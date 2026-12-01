@@ -1,0 +1,10 @@
+# Filter groups on the Projects page. Each project sets `category:` to one of these keys.
+professional:
+  label: Professional
+  icon: fas fa-briefcase
+personal:
+  label: Open source & personal
+  icon: fab fa-github
+academic:
+  label: Academic & early work
+  icon: fas fa-graduation-cap

@@ -1,6 +1,7 @@
 ---
 title: Unveiling Flavors of India – Tableau
 date: 2021-03-22
+category: academic
 tags: [eda, tableau, cuisine, visualization]
 ---
 

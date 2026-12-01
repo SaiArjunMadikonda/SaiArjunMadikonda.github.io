@@ -2,6 +2,7 @@
 title: SQL Server Archival & Performance Engineering
 date: 2026-09-01
 featured: true
+category: professional
 tags: [sql server, performance, archival, deadlocks, data engineering]
 ---
 

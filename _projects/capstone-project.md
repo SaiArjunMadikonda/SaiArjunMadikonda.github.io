@@ -1,6 +1,7 @@
 ---
 title: Vodka Sales & Operations Optimization
 date: 2023-12-01
+category: academic
 tags: [analytics, pricing, operations, capstone]
 ---
 

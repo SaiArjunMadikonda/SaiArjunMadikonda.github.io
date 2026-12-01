@@ -2,6 +2,7 @@
 title: AI Doc Verifier
 date: 2026-11-20
 featured: true
+category: personal
 tags: [ai, llm, github actions, documentation, python, openapi]
 ---
 

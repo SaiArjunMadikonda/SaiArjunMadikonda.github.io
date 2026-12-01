@@ -2,6 +2,7 @@
 title: Control-M Migration & Job Reliability
 date: 2026-10-01
 featured: true
+category: professional
 tags: [control-m, automation, powershell, scheduling, sre]
 ---
 

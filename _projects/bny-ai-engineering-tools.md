@@ -2,6 +2,7 @@
 title: AI-Assisted Engineering Tools
 date: 2026-07-01
 featured: true
+category: professional
 tags: [ai, llm, mcp, rag, python]
 ---
 

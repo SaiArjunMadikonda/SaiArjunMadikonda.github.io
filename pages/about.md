@@ -1,15 +1,13 @@
 ---
 layout: page
 title: About
+eyebrow: About me
+lead: Platform and DevOps engineer with 5+ years supporting financial-services applications across CI/CD, releases, batch scheduling, SQL Server and production operations.
 permalink: /about/
 weight: 1
 ---
 
-## 👋 Hello, I'm Sai Arjun Madikonda
-
-I'm a platform and DevOps engineer with 5+ years of experience supporting financial-services applications across CI/CD, releases, batch scheduling, SQL Server and production operations.
-
-At **BNY** I joined the SRE team for an ETF and fund-processing platform as an intern in 2023 and have been there full-time since January 2024. The platform runs roughly 45–50 microservices and 100+ repositories across Development, Test, UAT, Load, Automation and Production. My day-to-day spans:
+At **BNY** I joined the SRE team for an ETF and fund-processing platform as an intern in 2023, and I've been there full-time since January 2024. The platform runs roughly 45–50 microservices and 100+ repositories across Development, Test, UAT, Load, Automation and Production. My day-to-day spans:
 
 - **Release ownership.** I'm the release owner and primary UAT contact for nine engineering pods, coordinating monthly releases, hotfixes and environment readiness.
 - **CI/CD and developer support.** I build and maintain GitLab pipelines and help developers work out *why* a job failed: code, dependency, configuration, environment or access.
@@ -22,23 +20,6 @@ Before BNY I spent two years as a database developer at **Tech Mahindra**, worki
 
 I like problems that cross system boundaries, where the answer is in a pipeline log, a Control-M schedule and a deadlock graph all at once. And I like leaving the process easier to run than I found it.
 
----
+## Timeline
 
-### 🎓 Education
-
-**University of Maryland, College Park**
-*MS in Business Analytics (Aug 2022 – Dec 2023)*
-Big Data & AI, Predictive Analytics, Python, SQL, Data Visualization
-
-**GITAM University, Hyderabad**
-*B.Tech in Electronics and Communication Engineering (2017–2021)*. GPA: 7.83/10
-
----
-
-<h1>Tech Stack</h1>
-{% include tech-stack.html %}
-
-<h1>Timeline</h1>
-<div class="row">
-{% include about/timeline.html %}
-</div>
+{% include timeline.html %}

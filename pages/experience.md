@@ -1,11 +1,11 @@
 ---
 title: Experience
 layout: page
+eyebrow: Career
+lead: Five-plus years across platform engineering, DevOps, SRE and database development, most recently on the SRE team for an ETF and fund-processing platform at BNY.
 permalink: /experience/
 weight: 2
 ---
-
-## Professional Experience
 
 ### BNY, New York, USA
 #### Software & Platform Engineer, SRE team (ETF / Fund Processing platform) | Jan 2024 – Present

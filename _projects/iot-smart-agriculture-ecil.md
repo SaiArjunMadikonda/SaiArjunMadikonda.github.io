@@ -1,6 +1,7 @@
 ---
 title: IoT-Based Smart Agriculture System (ECIL)
 date: 2020-11-10
+category: academic
 tags: [iot, arduino, agriculture, automation]
 ---
 

@@ -1,6 +1,7 @@
 ---
 title: Smart Garbage Monitoring System (IoT)
 date: 2021-05-20
+category: academic
 tags: [iot, arduino, sensors, smart city]
 ---
 

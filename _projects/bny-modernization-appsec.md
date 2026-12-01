@@ -2,6 +2,7 @@
 title: Java / .NET Modernization & Application Security
 date: 2026-06-01
 featured: true
+category: professional
 tags: [java, spring boot, .net, appsec, veracode]
 ---
 

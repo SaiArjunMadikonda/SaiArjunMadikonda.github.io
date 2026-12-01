@@ -2,6 +2,7 @@
 title: Enterprise Domain & Configuration Migration
 date: 2026-05-01
 featured: true
+category: professional
 tags: [migration, configuration, gitlab, cross-team]
 ---
 

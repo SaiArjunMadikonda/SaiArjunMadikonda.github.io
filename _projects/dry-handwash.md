@@ -1,6 +1,7 @@
 ---
 title: Dry Handwash Machine (Fog-Based)
 date: 2021-04-15
+category: academic
 tags: [embedded, iot, hygiene, automation]
 ---
 

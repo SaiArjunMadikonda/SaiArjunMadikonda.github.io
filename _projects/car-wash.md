@@ -1,6 +1,7 @@
 ---
 title: PLC-Based Water Recycling Car Wash System (BHEL)
 date: 2020-08-25
+category: academic
 tags: [plc, automation, sustainability, bhel]
 ---
 

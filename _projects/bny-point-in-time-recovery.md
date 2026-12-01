@@ -2,6 +2,7 @@
 title: Point-in-Time Recovery for an ETF Basket Application
 date: 2026-08-01
 featured: true
+category: professional
 tags: [resilience, aws s3, rest api, disaster recovery]
 ---
 
