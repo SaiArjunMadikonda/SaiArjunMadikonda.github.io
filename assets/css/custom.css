@@ -1010,3 +1010,12 @@ small[id="attribution"] {
 .carousel-indicators .active {
     background-color: #29d6cd !important; /* Cyan color for active dot */
 }
+
+/* Font Awesome fallback for tools without a devicon */
+.tech-item .tech-fa {
+  font-size: 44px;
+  line-height: 50px;
+  height: 50px;
+  color: inherit;
+  opacity: 0.85;
+}

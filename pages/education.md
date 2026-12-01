@@ -1,6 +1,7 @@
 ---
 title: Education
 layout: page
+weight: 4
 permalink: /education/
 ---
 

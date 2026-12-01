@@ -1,0 +1,64 @@
+# Tech stack shown on the home and About pages.
+# `icon` is a devicon path (https://github.com/devicons/devicon/tree/master/icons).
+# Leave `icon` out to show a Font Awesome fallback (`fa`), for tools devicon doesn't cover.
+
+- category: CI/CD & Release Engineering
+  description: Pipelines, branching, releases and the environments they move through.
+  items:
+    - { name: GitLab CI/CD, icon: gitlab/gitlab-original }
+    - { name: Git, icon: git/git-original }
+    - { name: Maven, icon: maven/maven-original }
+    - { name: Docker, icon: docker/docker-original }
+    - { name: OpenShift / Kubernetes, icon: kubernetes/kubernetes-original }
+    - { name: Helm, icon: helm/helm-original }
+    - { name: SonarQube, icon: sonarqube/sonarqube-original }
+    - { name: Jenkins, icon: jenkins/jenkins-original }
+
+- category: Automation & Scheduling
+  description: Making operational work repeatable and unattended.
+  items:
+    - { name: PowerShell, icon: powershell/powershell-original }
+    - { name: Python, icon: python/python-original }
+    - { name: Bash, icon: bash/bash-original }
+    - { name: Control-M, fa: fas fa-calendar-check }
+    - { name: Windows Batch, fa: fas fa-terminal }
+    - { name: Linux, icon: linux/linux-original }
+
+- category: Databases & Data Delivery
+  description: Performance, concurrency, archival and database change delivery.
+  items:
+    - { name: SQL Server, icon: microsoftsqlserver/microsoftsqlserver-plain }
+    - { name: Oracle, icon: oracle/oracle-original }
+    - { name: Liquibase, icon: liquibase/liquibase-original }
+    - { name: SSIS, fa: fas fa-exchange-alt }
+    - { name: Kafka, icon: apachekafka/apachekafka-original }
+    - { name: AWS S3, icon: amazonwebservices/amazonwebservices-original }
+
+- category: Observability & Operations
+  description: Finding out what actually happened before deciding what to change.
+  items:
+    - { name: Splunk, fa: fas fa-search }
+    - { name: SQL Sentry, fa: fas fa-heartbeat }
+    - { name: Extended Events, fa: fas fa-stopwatch }
+    - { name: AppDynamics, fa: fas fa-chart-line }
+    - { name: Jira, icon: jira/jira-original }
+    - { name: Confluence, icon: confluence/confluence-original }
+
+- category: Application Platforms
+  description: Runtimes and frameworks I upgrade, build and troubleshoot.
+  items:
+    - { name: Java, icon: java/java-original }
+    - { name: Spring Boot, icon: spring/spring-original }
+    - { name: .NET, icon: dotnetcore/dotnetcore-original }
+    - { name: C#, icon: csharp/csharp-original }
+    - { name: Angular, icon: angular/angular-original }
+
+- category: AI-Assisted Engineering & Analytics
+  description: LLM tooling for engineering work, plus my analytics background.
+  items:
+    - { name: MCP, fa: fas fa-plug }
+    - { name: RAG / LLMs, fa: fas fa-robot }
+    - { name: Pandas, icon: pandas/pandas-original }
+    - { name: Scikit-learn, icon: scikitlearn/scikitlearn-original }
+    - { name: Tableau, icon: tableau/tableau-original }
+    - { name: Power BI, icon: powerbi/powerbi-original }

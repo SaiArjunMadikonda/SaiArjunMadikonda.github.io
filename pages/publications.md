@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Publications
+weight: 5
 permalink: /publications/
 ---
 

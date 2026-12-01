@@ -2,14 +2,14 @@
 layout: page
 title: Contact
 permalink: /contact/
+weight: 6
 ---
 
 ## 📬 Get in Touch
 
-📍 **Location:** Woodstock, Maryland  
-📞 **Phone:** 732-599-589  
-📧 **Email:** sai@example.com  
-🔗 [LinkedIn](https://www.linkedin.com/in/saiarjunmadikonda)  
-🌐 [Portfolio](https://saiarjunmadikonda.github.io)
+📍 **Location:** {{ site.author.location }}
+📧 **Email:** [{{ site.author.email }}](mailto:{{ site.author.email }})
+🔗 [LinkedIn]({{ site.author.linkedin_url }})
+💻 [GitHub](https://github.com/{{ site.author.github }})
 
-Whether it's opportunities, collaboration, or just to say hey — feel free to reach out! 
+I'm open to conversations about platform, DevOps, SRE and database engineering roles, or just about CI/CD and Control-M war stories. Feel free to reach out!
