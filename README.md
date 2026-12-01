@@ -1,25 +1,35 @@
-# Portfolio
+# Sai Arjun Madikonda · Portfolio
 
-This repository contains the source code for my personal website, hosted on GitHub Pages at [https://vishnumandala.github.io](https://vishnumandala.github.io). The site is built with [Jekyll](https://jekyllrb.com/) and leverages the elegant **portfolYOU** theme to showcase my projects, experiences, and ideas in a clean, minimalist style.
+Source for my personal website: **[saiarjunmadikonda.github.io](https://saiarjunmadikonda.github.io)**
 
-## Theme
+I'm a platform and DevOps engineer working across GitLab CI/CD, release management, Control-M scheduling, SQL Server and production operations. The site covers my experience, projects, publications and how to reach me.
 
-The website uses the **portfolYOU** theme—a beautiful portfolio Jekyll theme that works seamlessly with GitHub Pages. Special thanks to [yousinix](https://github.com/yousinix/portfolYOU) for creating this excellent theme, which is licensed under the MIT License.
+## Built with
 
-## Features
+- [Jekyll](https://jekyllrb.com/) on GitHub Pages
+- The [portfolYOU](https://github.com/yousinix/portfolYOU) theme by yousinix (MIT License), with local overrides in `_includes/` and `assets/`
 
-- **Responsive Design:** A modern, mobile-friendly layout.
-- **Jekyll-Powered:** Easy content management with GitHub Pages.
-- **Portfolio Showcase:** Highlighting projects and professional work.
-- **Customizable:** Simple configuration files for personal tweaks.
+## Editing content
 
-## Get in Touch
+| What | Where |
+|---|---|
+| Name, tagline, social links | `_config.yml` |
+| About / Experience / Education / Publications / Contact | `pages/` |
+| Projects (one file each; `featured: true` shows it on the home page) | `_projects/` |
+| Tech stack icons | `_data/tech-stack.yml` |
+| Timeline on the About page | `_data/timeline.yml` |
 
-I'm always excited to connect with fellow creatives and tech enthusiasts. Feel free to reach out via email or connect with me on social media.
-- Email: vishnum@terpmail.umd.edu
-- LinkedIn: https://www.linkedin.com/in/vishnumandala
+## Run locally
 
-Thank you for visiting!
+With Docker:
 
-## License
-This project is licensed under the MIT License.
+```powershell
+docker run --rm -p 4000:4000 -v "${PWD}:/srv/jekyll" jekyll/jekyll:latest sh -c "bundle install && bundle exec jekyll serve --host 0.0.0.0 --config _config.yml,_config.dev.yml --force_polling"
+```
+
+Then open http://localhost:4000.
+
+## Contact
+
+- LinkedIn: [linkedin.com/in/saiarjunmadikonda](https://www.linkedin.com/in/saiarjunmadikonda/)
+- GitHub: [@SaiArjunMadikonda](https://github.com/SaiArjunMadikonda)
