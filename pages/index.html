@@ -112,17 +112,4 @@ permalink: /
   </div>
 </section>
 
-<section class="section">
-  <div class="container">
-    <div class="cta reveal">
-      <div>
-        <h2>Let's talk.</h2>
-        <p>I'm open to conversations about platform, DevOps, SRE and database engineering roles, or just swapping CI/CD and Control-M war stories.</p>
-      </div>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="mailto:{{ site.author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i> Email me</a>
-        <a class="btn btn-ghost" href="{{ site.author.linkedin_url }}" target="_blank" rel="noopener"><i class="fab fa-linkedin-in" aria-hidden="true"></i> LinkedIn</a>
-      </div>
-    </div>
-  </div>
-</section>
+{% include cta.html %}

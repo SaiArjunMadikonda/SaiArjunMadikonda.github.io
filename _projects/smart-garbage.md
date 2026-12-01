@@ -3,6 +3,8 @@ title: Smart Garbage Monitoring System (IoT)
 date: 2021-05-20
 category: academic
 tags: [iot, arduino, sensors, smart city]
+summary: "Ultrasonic-sensor bins reporting fill levels to a dashboard, with route optimization for collection."
+org: "GITAM University"
 ---
 
 Engineered an IoT system to monitor garbage bin levels and optimize waste collection.

@@ -1,0 +1,77 @@
+---
+layout: default
+title: Experience
+description: Five-plus years across platform engineering, DevOps, SRE and database development, most recently on the SRE team for an ETF and fund-processing platform at BNY.
+permalink: /experience/
+weight: 2
+---
+
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">Career</p>
+    <h1>Experience</h1>
+    <p class="lead">Five-plus years across platform engineering, DevOps, SRE and database development. Most recently I've been on the SRE team for an ETF and fund-processing platform at BNY.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="{{ '/projects/' | relative_url }}">See case studies <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+      <a class="btn btn-ghost" href="{{ site.author.linkedin_url }}" target="_blank" rel="noopener"><i class="fab fa-linkedin-in" aria-hidden="true"></i> LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tight">
+  <div class="container xp-list">
+    {%- for job in site.data.experience %}
+    <article class="card xp reveal" id="{{ job.company | slugify }}">
+      <header class="xp-head">
+        <span class="xp-mark" aria-hidden="true">{{ job.mark }}</span>
+        <div class="xp-title">
+          <h2>{{ job.company }}</h2>
+          <p class="muted"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> {{ job.location }} <span class="dot-sep">·</span> {{ job.period }}</p>
+        </div>
+      </header>
+
+      <ol class="xp-roles">
+        {%- for role in job.roles %}
+        <li>
+          <span class="xp-role-dot{% if role.current %} is-current{% endif %}" aria-hidden="true"></span>
+          <strong>{{ role.title }}</strong>
+          <span class="xp-role-period">{{ role.period }}{% if role.current %} <span class="badge-now">Current</span>{% endif %}</span>
+        </li>
+        {%- endfor %}
+      </ol>
+
+      <p class="xp-summary">{{ job.summary }}</p>
+
+      {%- if job.metrics %}
+      <div class="xp-metrics">
+        {%- for m in job.metrics %}
+        <div class="xp-metric"><strong>{{ m.value }}</strong><span>{{ m.label }}</span></div>
+        {%- endfor %}
+      </div>
+      {%- endif %}
+
+      <div class="xp-areas">
+        {%- for area in job.areas %}
+        <section class="xp-area">
+          <h3><span class="xp-area-icon"><i class="{{ area.icon }}" aria-hidden="true"></i></span>{{ area.title }}</h3>
+          <ul>
+            {%- for pt in area.points %}
+            <li>{{ pt | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+            {%- endfor %}
+          </ul>
+        </section>
+        {%- endfor %}
+      </div>
+
+      <footer class="xp-stack">
+        <span class="xp-stack-label">Stack</span>
+        <ul class="tags">
+          {%- for t in job.stack %}<li>{{ t }}</li>{% endfor -%}
+        </ul>
+      </footer>
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+
+{% include cta.html title="Want the details?" text="Each area above has a full case study on the projects page. I'm also happy to walk through any of them in a conversation." %}

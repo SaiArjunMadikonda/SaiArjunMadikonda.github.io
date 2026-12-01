@@ -4,6 +4,9 @@ date: 2026-06-01
 featured: true
 category: professional
 tags: [java, spring boot, .net, appsec, veracode]
+summary: "Java 25, Spring Boot 4.1 and .NET 10 upgrades, plus 26 Veracode and Sonar remediation items."
+role: "Platform engineer"
+org: "BNY"
 ---
 
 Keeping services on supported runtimes and free of known vulnerabilities, without changing their business behaviour.

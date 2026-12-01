@@ -4,6 +4,9 @@ date: 2026-08-01
 featured: true
 category: professional
 tags: [resilience, aws s3, rest api, disaster recovery]
+summary: "S3-based transaction capture and replay to recover a 15-module ETF basket app to a point in time."
+role: "Co-developer with one other engineer"
+org: "BNY"
 ---
 
 Capturing transactions outside the normal database path so an application can recover to a point in time after a bad change.

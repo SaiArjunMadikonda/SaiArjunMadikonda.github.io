@@ -1,0 +1,92 @@
+# Experience page content. One entry per employer; roles listed newest first.
+- company: BNY
+  mark: BNY
+  location: New York, USA
+  period: Jun 2023 – Present
+  roles:
+    - title: Software & Platform Engineer, SRE team
+      period: Jan 2024 – Present
+      current: true
+    - title: Database & DevOps Engineer Intern
+      period: Jun 2023 – Dec 2023
+  summary: >-
+    SRE team for an ETF and fund-processing platform covering basket operations, pricing,
+    pre- and post-order processing, shared services and reporting. Roughly 45–50 microservices
+    and 100+ repositories across Development, Test, UAT, Load, Automation and Production.
+  metrics:
+    - { value: "9", label: "engineering pods I own releases for" }
+    - { value: "600+", label: "jobs in the Control-M migration program" }
+    - { value: "30+", label: "stored procedures tuned" }
+    - { value: "100+", label: "merge requests in an enterprise config migration" }
+  areas:
+    - title: Release management & UAT
+      icon: fas fa-rocket
+      points:
+        - "Release owner and primary UAT contact for **nine pods**: coordinated **12 monthly releases and 5+ hotfixes**, including sequencing, freezes and stabilization."
+        - "Prepared Test, UAT, Load and Automation environments; compared Load against UAT to close readiness gaps."
+        - "Created, protected and merged monthly release branches across repositories."
+    - title: GitLab CI/CD & developer support
+      icon: fas fa-code-branch
+      points:
+        - "Set up repositories and pipelines for **20+ services and interfaces** (Java, .NET, UI), plus daily Test deployments."
+        - "Troubleshoot failed pipelines from the real job output, then verify the rerun with the owning team."
+        - "Work across GitLab CI YAML templates, Maven, Docker, Sonar gates and compliance stages."
+    - title: Control-M migration & job reliability
+      icon: fas fa-calendar-check
+      points:
+        - "Coordinated migration work in a program moving **600+ jobs** from ESP and Windows Task Scheduler to Control-M."
+        - "Removed interactive prompts that hung batch jobs, and moved credentials out of **15 maintenance scripts**."
+        - "Investigated failed and long-running jobs, schedules, agents and file watchers."
+    - title: Database engineering
+      icon: fas fa-database
+      points:
+        - "Tuned **30+ stored procedures** and investigated **25+ deadlock and blocking cases** in basket, order and pricing workflows."
+        - "Built archival with exception handling and alerts, and a parallel design across **11 databases** targeting **~8h → ~1h**."
+        - "Delivered SQL Server and Oracle changes with Liquibase across **30+ microservices**."
+    - title: Resilience, modernization & security
+      icon: fas fa-shield-alt
+      points:
+        - "Point-in-time recovery for a 15-module ETF basket app: S3 transaction capture and replay, cutting data-loss exposure from **up to 24h to near real time**."
+        - "Java 17 → 21 → 25, Spring Boot 4.1 and .NET 8 → 10 upgrades; **26 AppSec remediation items** (Veracode, CORS, log injection)."
+        - "Enterprise domain migration: **100+ merge requests across 50+ repositories**."
+    - title: Production support & AI tooling
+      icon: fas fa-life-ring
+      points:
+        - "L1 investigation and escalation for Production, UAT and Test incidents using Splunk, OpenShift logs, pipelines, jobs and SQL diagnostics."
+        - "Tested an MCP integration that lets an AI agent explain GitLab pipeline failures, and contributed to a Git + Jira RAG service."
+        - "Wrote Python tests for an LLM merge-request risk assessment used by **100+ engineers across 127 repos**."
+  stack: [GitLab CI/CD, Control-M, SQL Server, Oracle, Liquibase, PowerShell, Python, Splunk, OpenShift, Docker, Maven, Java, Spring Boot, .NET, AWS S3, Veracode, Jira]
+
+- company: Tech Mahindra
+  mark: TM
+  location: Hyderabad, India
+  period: Nov 2020 – Jun 2022
+  roles:
+    - title: Database Developer
+      period: Nov 2020 – Jun 2022
+  summary: >-
+    Database development and administration for enterprise SQL Server estates: migration,
+    disaster recovery, replication, security and performance, with on-call support.
+  areas:
+    - title: Migration & disaster recovery
+      icon: fas fa-server
+      points:
+        - "Led a SQL Server 2016 migration proof of concept and evaluated SQL Server 2019 for enterprise readiness."
+        - "Implemented Log Shipping for DR, plus Transactional and Snapshot Replication."
+        - "Installed, configured, upgraded and patched SQL Server instances across environments."
+    - title: Data engineering & security
+      icon: fas fa-lock
+      points:
+        - "Designed table partitioning and archiving; implemented Transparent Data Encryption."
+        - "Built and maintained SSIS packages; implemented Change Data Capture and Change Tracking."
+    - title: Performance & monitoring
+      icon: fas fa-tachometer-alt
+      points:
+        - "Tuned slow queries with execution plans; managed missing, unused and duplicate indexes."
+        - "Automated daily health-check reports with VBScript; monitored with SQL Sentry and SolarWinds."
+    - title: Operations & support
+      icon: fas fa-headset
+      points:
+        - "Managed backups (including Rubrik), storage capacity and maintenance plans."
+        - "On-call DBA support, and escalations with Microsoft support for high-severity issues."
+  stack: [SQL Server, SSIS, T-SQL, Log Shipping, Replication, TDE, CDC/CT, VBScript, SQL Sentry, SolarWinds, Rubrik]

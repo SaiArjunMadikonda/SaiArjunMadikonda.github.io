@@ -4,11 +4,14 @@ date: 2026-11-30
 featured: true
 category: personal
 tags: [postgresql, pitr, pgbackrest, docker, python, fastapi, sre]
+summary: "A reproducible PostgreSQL point-in-time recovery drill with pre-checks, isolated restore, verification and RTO/RPO reporting."
+role: "Author"
+links:
+  - { label: "GitHub repository", url: "https://github.com/SaiArjunMadikonda/DRS-Database-recovery-system-", icon: "fab fa-github" }
 ---
 
 A lab that demonstrates **PostgreSQL point-in-time recovery** end to end. A demo database suffers a controlled accidental deletion. The lab restores a copy to just before it in a separate, disposable instance, verifies the recovered rows, and reports what came back and how long it took.
 
-🔗 [View on GitHub](https://github.com/SaiArjunMadikonda/DRS-Database-recovery-system-)
 
 ## Why I built it
 At work I collaborated on point-in-time recovery for a financial application. This is a public, independently built version of the idea, so the full workflow can be shown and tested in the open.

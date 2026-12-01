@@ -1,0 +1,72 @@
+---
+layout: default
+title: Education
+description: A Master's in Business Analytics from the University of Maryland on top of an engineering degree in electronics and communication from GITAM University.
+permalink: /education/
+weight: 4
+---
+
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">Education</p>
+    <h1>Analytics on top of an <span class="grad">engineering</span> foundation.</h1>
+    <p class="lead">A Master's in Business Analytics from the University of Maryland, built on a degree in electronics and communication engineering where I did embedded systems, IoT and published research.</p>
+  </div>
+</section>
+
+<section class="section section-tight">
+  <div class="container edu-list">
+    {%- for e in site.data.education %}
+    {%- assign related = site.projects | where: "org", e.projects_org | sort: "date" | reverse -%}
+    <article class="card edu reveal">
+      <div class="edu-main">
+        <header class="xp-head">
+          <span class="xp-mark" aria-hidden="true">{{ e.mark }}</span>
+          <div class="xp-title">
+            <h2>{{ e.degree }}</h2>
+            <p class="muted"><strong class="edu-school">{{ e.school }}</strong> <span class="dot-sep">·</span> {{ e.location }}</p>
+          </div>
+        </header>
+
+        <div class="edu-meta">
+          <span><i class="far fa-calendar" aria-hidden="true"></i> {{ e.period }}</span>
+          {%- if e.gpa %}<span><i class="fas fa-award" aria-hidden="true"></i> GPA {{ e.gpa }}</span>{% endif %}
+        </div>
+
+        {%- if e.highlight %}<p class="edu-highlight"><i class="fas fa-star" aria-hidden="true"></i> {{ e.highlight }}</p>{% endif %}
+
+        <p class="facts-label">Relevant coursework</p>
+        <ul class="chips">
+          {%- for c in e.coursework %}<li class="chip"><span>{{ c }}</span></li>{% endfor -%}
+        </ul>
+      </div>
+
+      {%- if related.size > 0 %}
+      <aside class="edu-side">
+        <p class="facts-label">Projects from this program</p>
+        <ul class="edu-projects">
+          {%- for p in related %}
+          <li><a href="{{ p.url | relative_url }}"><span>{{ p.title }}</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a></li>
+          {%- endfor %}
+        </ul>
+      </aside>
+      {%- endif %}
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="card research-banner reveal">
+      <div class="focus-icon"><i class="fas fa-book-open" aria-hidden="true"></i></div>
+      <div>
+        <h2>Research during my undergraduate degree</h2>
+        <p class="muted">Four papers on machine learning for irrigation, data-science visualization, privacy-preserving computation and chaos-based cryptography.</p>
+      </div>
+      <a class="btn btn-primary" href="{{ '/publications/' | relative_url }}">View publications <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+  </div>
+</section>
+
+{% include cta.html %}

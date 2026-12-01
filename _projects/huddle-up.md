@@ -4,11 +4,15 @@ date: 2026-11-25
 featured: true
 category: personal
 tags: [next.js, typescript, prisma, supabase, vercel]
+summary: "A community events platform that forms small interest-based groups under hard constraints, live on Vercel."
+role: "Author"
+links:
+  - { label: "Live site", url: "https://huddle-up-pi.vercel.app", icon: "fas fa-external-link-alt" }
+  - { label: "GitHub repository", url: "https://github.com/SaiArjunMadikonda/Event--Org", icon: "fab fa-github" }
 ---
 
 A platform that helps people turn a shared interest into a real-world meetup with a small group. An organizer creates an event, people register and pick interests, the system proposes small groups, the organizer reviews and publishes them, and each attendee sees their group.
 
-🔗 [View on GitHub](https://github.com/SaiArjunMadikonda/Event--Org) · [Live site](https://huddle-up-pi.vercel.app)
 
 ## Group-matching engine
 A pure TypeScript module with Vitest tests. It forms interest-based groups under **hard rules that are re-validated at publish time**, so a stale preview can never be published:

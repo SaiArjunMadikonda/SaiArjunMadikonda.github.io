@@ -1,0 +1,30 @@
+# Publications page content, newest first.
+- title: Analysis on Applications of Artificial Intelligence Based on Machine Learning in Agriculture for the Optimization of Irrigation
+  journal: Design Engineering (Toronto)
+  issue: Volume 2021, Issue 9
+  date: Dec 15, 2021
+  url: https://www.thedesignengineering.com/index.php/DE
+  scopus: { label: "Scopus source 28687", url: "https://www.scopus.com/sourceid/28687" }
+  topics: [machine learning, agriculture, irrigation]
+
+- title: Analysis on Visualization of Data Science Integrated to Different Research with Networks Theory
+  journal: International Journal of Creative Research Thoughts (IJCRT)
+  issue: Volume 9, Issue 12
+  date: Dec 15, 2021
+  url: https://www.ijcrt.org
+  topics: [data science, visualization, network theory]
+
+- title: Study on Privacy Preservation for the Data Generated from Various Sources Using Secure Multi-Party Computation Protocols
+  journal: International Research Journal of Engineering and Technology (IRJET)
+  issue: Volume 8, Issue 9
+  date: Sep 1, 2021
+  url: https://www.irjet.net
+  topics: [privacy, secure multi-party computation]
+
+- title: Analysis on a High Level of Data Security Using a Novel Chaos-Based Cryptography Based on the Trustworthiness of Mobile Agents in a Distributed Environment
+  journal: Turkish Online Journal of Qualitative Inquiry (TOJQI)
+  issue: Volume 12, Issue 10
+  date: Jan 7, 2021
+  url: https://tojqi.net/index.php/journal/index
+  scopus: { label: "Scopus source 21101019739", url: "https://www.scopus.com/sourceid/21101019739" }
+  topics: [cryptography, chaos theory, distributed systems]

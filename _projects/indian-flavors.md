@@ -3,6 +3,8 @@ title: Unveiling Flavors of India – Tableau
 date: 2021-03-22
 category: academic
 tags: [eda, tableau, cuisine, visualization]
+summary: "Five interactive Tableau dashboards exploring 100+ regional Indian recipes by taste and ingredients."
+org: "GITAM University"
 ---
 
 Explored Indian regional cuisine using Tableau dashboards and data analysis.

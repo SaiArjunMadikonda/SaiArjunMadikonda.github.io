@@ -1,29 +1,55 @@
 ---
 layout: default
 title: Projects
+description: Case studies from platform work at BNY, open-source projects on GitHub, and earlier academic and embedded-systems work.
 permalink: /projects/
 weight: 3
 ---
 {%- assign all = site.projects | sort: "date" | reverse -%}
-<header class="page-header container">
-  <p class="eyebrow">Work</p>
-  <h1>Projects</h1>
-  <p class="lead">Case studies from my platform work at BNY, open-source projects on GitHub, and earlier academic and embedded-systems work.</p>
-</header>
+{%- assign intros = "professional|Case studies from the SRE team at BNY. Internal system names are left out. Each page covers the problem, my role and what changed.;personal|Things I build in the open: recovery tooling, AI developer tools and a full-stack web app. Code is on GitHub.;academic|Analytics work from my Master's at Maryland, and embedded and IoT projects from my engineering degree." | split: ";" -%}
 
-<div class="container" style="padding-bottom: 72px;">
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">Work</p>
+    <h1>Projects</h1>
+    <p class="lead">Case studies from my platform work at BNY, open-source projects on GitHub, and earlier academic and embedded-systems work.</p>
+  </div>
+</section>
+
+<div class="container filters-bar">
   <div class="filters" role="group" aria-label="Filter projects">
     <button class="filter" type="button" data-filter="all" aria-pressed="true">All<span class="count">{{ all.size }}</span></button>
     {%- for c in site.data.project-categories %}
       {%- assign n = all | where: "category", c[0] | size -%}
       {%- if n > 0 %}
-    <button class="filter" type="button" data-filter="{{ c[0] }}" aria-pressed="false">{{ c[1].label }}<span class="count">{{ n }}</span></button>
+    <button class="filter" type="button" data-filter="{{ c[0] }}" aria-pressed="false"><i class="{{ c[1].icon }}" aria-hidden="true"></i> {{ c[1].label }}<span class="count">{{ n }}</span></button>
       {%- endif %}
     {%- endfor %}
   </div>
-  <div class="grid-3">
-    {%- for p in all %}
-      {% include project-card.html project=p %}
-    {%- endfor %}
-  </div>
 </div>
+
+{%- for c in site.data.project-categories %}
+  {%- assign group = all | where: "category", c[0] -%}
+  {%- if group.size > 0 %}
+  {%- assign intro = "" -%}
+  {%- for row in intros -%}{%- assign kv = row | split: "|" -%}{%- if kv[0] == c[0] -%}{%- assign intro = kv[1] -%}{%- endif -%}{%- endfor -%}
+<section class="section project-group {% cycle '', 'section-alt', '' %}" data-group="{{ c[0] }}" id="{{ c[0] }}">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow"><i class="{{ c[1].icon }}" aria-hidden="true"></i> {{ group.size }} projects</p>
+        <h2>{{ c[1].label }}</h2>
+        <p>{{ intro }}</p>
+      </div>
+    </div>
+    <div class="grid-3">
+      {%- for p in group %}
+        {% include project-card.html project=p %}
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+  {%- endif %}
+{%- endfor %}
+
+{% include cta.html title="Want to go deeper on one of these?" text="I'm happy to walk through any project in more detail: the constraints, the trade-offs and what I'd do differently." %}

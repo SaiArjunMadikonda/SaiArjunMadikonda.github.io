@@ -4,6 +4,9 @@ date: 2026-10-01
 featured: true
 category: professional
 tags: [control-m, automation, powershell, scheduling, sre]
+summary: "Migrating 600+ financial and database jobs to Control-M, then hardening them to run unattended."
+role: "Migration coordinator & automation"
+org: "BNY"
 ---
 
 Moving financial-processing and database jobs from ESP and Windows Task Scheduler to Control-M, then making them run reliably unattended.
