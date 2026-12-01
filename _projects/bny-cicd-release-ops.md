@@ -4,6 +4,9 @@ date: 2026-11-01
 featured: true
 category: professional
 tags: [gitlab, ci/cd, release management, uat, devops]
+summary: "Release ownership and GitLab CI/CD for nine engineering pods on a 45–50 microservice financial platform."
+role: "Release owner & CI/CD engineer"
+org: "BNY"
 ---
 
 Release ownership and GitLab CI/CD for nine engineering pods on an ETF and fund-processing platform at BNY, with roughly 45–50 microservices and 100+ repositories.

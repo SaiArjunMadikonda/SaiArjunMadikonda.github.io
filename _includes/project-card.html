@@ -3,7 +3,7 @@
 {%- if p.summary -%}{%- assign desc = p.summary -%}{%- else -%}{%- assign desc = p.content | strip_html | strip_newlines | truncate: 170 -%}{%- endif -%}
 <a class="card project-card reveal" href="{{ p.url | relative_url }}" data-category="{{ p.category }}">
   <div class="card-top">
-    <span class="card-kicker"><i class="{{ cat.icon | default: 'fas fa-folder' }}" aria-hidden="true"></i> {{ cat.label | default: "Project" }}</span>
+    <span class="card-kicker"><i class="{{ cat.icon | default: 'fas fa-folder' }}" aria-hidden="true"></i> {{ p.org | default: cat.label | default: "Project" }}</span>
     <span class="card-year">{{ p.date | date: "%Y" }}</span>
   </div>
   <h3>{{ p.title }}</h3>

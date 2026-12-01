@@ -4,6 +4,9 @@ date: 2026-07-01
 featured: true
 category: professional
 tags: [ai, llm, mcp, rag, python]
+summary: "My part in three team AI initiatives: an MCP integration, a Git + Jira RAG service and an LLM merge-request risk check."
+role: "Contributor & tester"
+org: "BNY"
 ---
 
 Three team initiatives that used LLMs to make engineering information easier to reach. My contribution differs for each.

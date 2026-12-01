@@ -4,6 +4,9 @@ date: 2026-09-01
 featured: true
 category: professional
 tags: [sql server, performance, archival, deadlocks, data engineering]
+summary: "Archival pipelines, a parallel 11-database design, and stored-procedure and deadlock tuning for SQL Server."
+role: "Database engineer"
+org: "BNY"
 ---
 
 Keeping operational databases fast and lean: archival and retention pipelines, a parallel archival design, and stored-procedure and concurrency tuning in financial-processing workflows.

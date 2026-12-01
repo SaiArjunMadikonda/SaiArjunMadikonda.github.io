@@ -4,11 +4,15 @@ date: 2026-11-20
 featured: true
 category: personal
 tags: [ai, llm, github actions, documentation, python, openapi]
+summary: "A GitHub Action that checks documentation claims against code and OpenAPI specs, with evidence for every finding."
+role: "Author (extends Red Hat's Code-to-Docs)"
+links:
+  - { label: "GitHub repository", url: "https://github.com/SaiArjunMadikonda/ai-doc-verifier", icon: "fab fa-github" }
+  - { label: "Review dashboard", url: "https://saiarjunmadikonda.github.io/ai-doc-verifier/", icon: "fas fa-external-link-alt" }
 ---
 
 A GitHub Action that keeps documentation honest. I extended Red Hat's MIT-licensed [Code-to-Docs](https://github.com/redhat-community-ai-tools/code-to-docs) project, which proposes doc edits from code changes. My version adds **verification**: it checks documentation claims against the repository and shows reviewers the evidence for every finding.
 
-🔗 [View on GitHub](https://github.com/SaiArjunMadikonda/ai-doc-verifier) · [Open the review dashboard](https://saiarjunmadikonda.github.io/ai-doc-verifier/)
 
 ## What I added
 - **`[verify-docs]` documentation audit.** Deterministic checks (no LLM needed) cover API contracts, code examples, environment variables, CLI flags, file and function references, and version claims. Results roll up into a 0–100 health score, and new contradictions fail the build.

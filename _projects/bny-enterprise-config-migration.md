@@ -4,6 +4,9 @@ date: 2026-05-01
 featured: true
 category: professional
 tags: [migration, configuration, gitlab, cross-team]
+summary: "An organization-wide domain change, delivered as 100+ merge requests across 50+ repositories."
+role: "Contributor"
+org: "BNY"
 ---
 
 An organization-wide domain and URL change that touched almost every layer of the platform.

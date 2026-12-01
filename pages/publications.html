@@ -1,0 +1,47 @@
+---
+layout: default
+title: Publications
+description: Four published papers from undergraduate research on AI in agriculture, data visualization, privacy-preserving computation and cryptography.
+permalink: /publications/
+weight: 5
+---
+{%- assign pubs = site.data.publications -%}
+{%- assign scopus = pubs | where_exp: "p", "p.scopus" -%}
+
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">Research</p>
+    <h1>Publications</h1>
+    <p class="lead">Papers from my undergraduate research on machine learning in agriculture, data visualization, privacy-preserving computation and cryptography.</p>
+    <div class="pub-stats">
+      <div><strong>{{ pubs.size }}</strong><span>papers published</span></div>
+      <div><strong>{{ scopus.size }}</strong><span>in Scopus-indexed sources</span></div>
+      <div><strong>2021</strong><span>publication year</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tight">
+  <div class="container pub-list">
+    {%- for p in pubs %}
+    <article class="card pub reveal">
+      <span class="pub-num" aria-hidden="true">{{ forloop.index | prepend: "0" | slice: -2, 2 }}</span>
+      <div class="pub-body">
+        <h2>{{ p.title }}</h2>
+        <p class="pub-journal"><i class="fas fa-book" aria-hidden="true"></i> <strong>{{ p.journal }}</strong> <span class="dot-sep">·</span> {{ p.issue }}</p>
+        <div class="pub-foot">
+          <span class="pub-date"><i class="far fa-calendar" aria-hidden="true"></i> {{ p.date }}</span>
+          {%- if p.scopus %}<span class="pub-badge"><i class="fas fa-check-circle" aria-hidden="true"></i> Scopus-indexed source</span>{% endif %}
+          <ul class="tags">{% for t in p.topics %}<li>{{ t }}</li>{% endfor %}</ul>
+        </div>
+      </div>
+      <div class="pub-links">
+        <a class="btn btn-ghost btn-sm" href="{{ p.url }}" target="_blank" rel="noopener">Journal <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+        {%- if p.scopus %}<a class="btn btn-ghost btn-sm" href="{{ p.scopus.url }}" target="_blank" rel="noopener">Scopus <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>{% endif %}
+      </div>
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+
+{% include cta.html %}

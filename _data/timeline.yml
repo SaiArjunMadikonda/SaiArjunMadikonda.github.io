@@ -1,24 +1,35 @@
+# Career & education timeline (About page). `kind` picks the dot style: work or study.
 - title: Software & Platform Engineer
-  from: January 2024
+  org: BNY · SRE team, ETF / Fund Processing platform
+  kind: work
+  from: Jan 2024
   to: Present
-  description: "<strong>BNY · SRE team, ETF / Fund Processing platform</strong><br><br>GitLab CI/CD and release ownership for nine pods, Control-M migration and hardening, Liquibase database delivery, SQL Server performance, point-in-time recovery, Java/.NET modernization, AppSec remediation and AI-assisted engineering tools."
+  detail: GitLab CI/CD and release ownership for nine pods, Control-M migration and hardening, Liquibase database delivery, SQL Server performance, point-in-time recovery, Java/.NET modernization, AppSec remediation and AI-assisted engineering tools.
 
 - title: Database & DevOps Engineer Intern
-  from: June 2023
-  to: December 2023
-  description: "<strong>BNY</strong><br><br>Query and resource investigation, database operations, archival, monitoring, and support for development and testing teams."
+  org: BNY
+  kind: work
+  from: Jun 2023
+  to: Dec 2023
+  detail: Query and resource investigation, database operations, archival, monitoring, and support for development and testing teams.
 
-- title: Master of Science in Business Analytics
-  from: August 2022
-  to: December 2023
-  description: "<strong>University of Maryland, College Park</strong><br><br><strong>Coursework:</strong> Big Data and AI, Data Mining and Predictive Analytics, Python for Data Analysis, Data Visualization, Database Management Systems, Price Optimization and Revenue Management."
+- title: MS in Business Analytics
+  org: University of Maryland, College Park
+  kind: study
+  from: Aug 2022
+  to: Dec 2023
+  detail: Big Data and AI, Data Mining and Predictive Analytics, Python for Data Analysis, Data Visualization, Database Management Systems, Price Optimization and Revenue Management.
 
 - title: Database Developer
-  from: November 2020
-  to: June 2022
-  description: "<strong>Tech Mahindra, Hyderabad</strong><br><br>SQL Server migration PoCs, log shipping for DR, replication, partitioning and archiving, TDE, SSIS, CDC/CT and query tuning, plus on-call DBA support."
+  org: Tech Mahindra, Hyderabad
+  kind: work
+  from: Nov 2020
+  to: Jun 2022
+  detail: SQL Server migration PoCs, log shipping for DR, replication, partitioning and archiving, TDE, SSIS, CDC/CT and query tuning, plus on-call DBA support.
 
 - title: B.Tech in Electronics & Communication Engineering
-  from: June 2017
+  org: GITAM University, Hyderabad · GPA 7.83/10
+  kind: study
+  from: Jun 2017
   to: May 2021
-  description: "<strong>GITAM University, Hyderabad</strong><br><strong>GPA:</strong> 7.83/10<br><br>Embedded systems and IoT projects. Four published research papers on AI in agriculture, data security and privacy-preserving computation."
+  detail: Embedded systems and IoT projects. Four published research papers on AI in agriculture, data security and privacy-preserving computation.

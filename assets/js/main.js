@@ -42,16 +42,15 @@
     items.forEach(function (el) { el.classList.add("in"); });
   }
 
-  // Project filters
+  // Project filters: show one category's section (or all)
   var filters = document.querySelectorAll(".filter");
   filters.forEach(function (btn) {
     btn.addEventListener("click", function () {
       var cat = btn.getAttribute("data-filter");
       filters.forEach(function (b) { b.setAttribute("aria-pressed", b === btn ? "true" : "false"); });
-      document.querySelectorAll(".project-card[data-category]").forEach(function (card) {
-        var show = cat === "all" || card.getAttribute("data-category") === cat;
-        card.hidden = !show;
-        if (show) card.classList.add("in");
+      document.querySelectorAll(".project-group").forEach(function (g) {
+        g.hidden = !(cat === "all" || g.getAttribute("data-group") === cat);
+        if (!g.hidden) g.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("in"); });
       });
     });
   });

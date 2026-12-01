@@ -1,0 +1,30 @@
+# Education page content, newest first. `projects_org` pulls matching projects (by `org`) onto the card.
+- degree: Master of Science in Business Analytics
+  school: University of Maryland, College Park
+  location: College Park, Maryland, USA
+  period: Aug 2022 – Dec 2023
+  mark: UMD
+  highlight: Capstone with Total Wine on RTD sales, cross-elasticity and bundled pricing
+  coursework:
+    - Big Data and Artificial Intelligence
+    - Data Mining and Predictive Analytics
+    - Data Processing and Analysis in Python
+    - Data Visualization and Web Analytics
+    - Database Management Systems
+    - Price Optimization and Revenue Management
+  projects_org: University of Maryland
+
+- degree: Bachelor of Technology in Electronics & Communication Engineering
+  school: GITAM University
+  location: Hyderabad, India
+  period: Jun 2017 – May 2021
+  mark: GU
+  gpa: 7.83 / 10
+  highlight: Four published research papers, plus embedded, IoT and computer-vision projects
+  coursework:
+    - Programming with C
+    - Object-Oriented Programming with C++
+    - Programming with Java
+    - Web Technologies
+    - Operations and Supply Chain Management
+  projects_org: GITAM University

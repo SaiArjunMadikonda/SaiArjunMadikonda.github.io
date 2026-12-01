@@ -2,19 +2,67 @@
 layout: default
 ---
 {%- assign cat = site.data.project-categories[page.category] -%}
-<header class="page-header container">
-  <a class="back-link" href="{{ '/projects/' | relative_url }}"><i class="fas fa-arrow-left" aria-hidden="true"></i> All projects</a>
-  <p class="eyebrow">{{ cat.label | default: "Project" }} · {{ page.date | date: "%Y" }}</p>
-  <h1>{{ page.title }}</h1>
-  {%- if page.tags.size > 0 %}
-  <ul class="tags">
-    {%- for tag in page.tags %}<li>{{ tag }}</li>{% endfor -%}
-  </ul>
-  {%- endif %}
+{%- assign ordered = site.projects | sort: "date" | reverse -%}
+{%- for p in ordered -%}
+  {%- if p.url == page.url -%}
+    {%- assign idx = forloop.index0 -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign prev_i = idx | minus: 1 -%}
+{%- assign next_i = idx | plus: 1 -%}
+{%- if prev_i >= 0 %}{% assign newer = ordered[prev_i] %}{% endif -%}
+{%- assign older = ordered[next_i] -%}
+
+<header class="page-hero">
+  <div class="container">
+    <a class="back-link" href="{{ '/projects/' | relative_url }}"><i class="fas fa-arrow-left" aria-hidden="true"></i> All projects</a>
+    <p class="eyebrow"><i class="{{ cat.icon }}" aria-hidden="true"></i> {{ cat.label | default: "Project" }}{% if page.org %} · {{ page.org }}{% endif %}</p>
+    <h1>{{ page.title }}</h1>
+    {%- if page.summary %}<p class="lead">{{ page.summary }}</p>{% endif %}
+    {%- if page.links %}
+    <div class="hero-actions">
+      {%- for l in page.links %}
+      <a class="btn {% if forloop.first %}btn-primary{% else %}btn-ghost{% endif %}" href="{{ l.url }}" target="_blank" rel="noopener"><i class="{{ l.icon }}" aria-hidden="true"></i> {{ l.label }}</a>
+      {%- endfor %}
+    </div>
+    {%- endif %}
+  </div>
 </header>
 
-<div class="container">
-  <article class="prose">
-    {{ content }}
-  </article>
-</div>
+<section class="section section-tight">
+  <div class="container split">
+    <article class="prose split-main">
+      {{ content }}
+    </article>
+
+    <aside class="split-side">
+      <div class="card facts-card">
+        <h3>At a glance</h3>
+        <dl class="facts">
+          {%- if page.role %}<div><dt><i class="fas fa-user" aria-hidden="true"></i> My role</dt><dd>{{ page.role }}</dd></div>{% endif %}
+          {%- if page.org %}<div><dt><i class="fas fa-building" aria-hidden="true"></i> Context</dt><dd>{{ page.org }}</dd></div>{% endif %}
+          <div><dt><i class="far fa-calendar" aria-hidden="true"></i> Year</dt><dd>{{ page.date | date: "%Y" }}</dd></div>
+          <div><dt><i class="{{ cat.icon }}" aria-hidden="true"></i> Type</dt><dd>{{ cat.label }}</dd></div>
+        </dl>
+        {%- if page.tags.size > 0 %}
+        <div class="facts-tags">
+          <p class="facts-label">Topics</p>
+          <ul class="tags">{% for tag in page.tags %}<li>{{ tag }}</li>{% endfor %}</ul>
+        </div>
+        {%- endif %}
+        {%- if page.category == "professional" %}
+        <p class="facts-note"><i class="fas fa-info-circle" aria-hidden="true"></i> Internal system names and details are omitted. Happy to discuss more in conversation.</p>
+        {%- endif %}
+      </div>
+    </aside>
+  </div>
+</section>
+
+<nav class="container project-pager" aria-label="More projects">
+  {%- if newer %}
+  <a class="card pager-link" href="{{ newer.url | relative_url }}"><span class="pager-dir"><i class="fas fa-arrow-left" aria-hidden="true"></i> Previous</span><strong>{{ newer.title }}</strong></a>
+  {%- else %}<span></span>{% endif %}
+  {%- if older %}
+  <a class="card pager-link pager-next" href="{{ older.url | relative_url }}"><span class="pager-dir">Next <i class="fas fa-arrow-right" aria-hidden="true"></i></span><strong>{{ older.title }}</strong></a>
+  {%- endif %}
+</nav>
