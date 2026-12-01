@@ -2,6 +2,7 @@
 title: "Huddle Up: Community Events & Smart Group Matching"
 date: 2026-11-25
 featured: true
+category: personal
 tags: [next.js, typescript, prisma, supabase, vercel]
 ---
 

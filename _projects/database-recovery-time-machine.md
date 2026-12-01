@@ -2,6 +2,7 @@
 title: Database Recovery Time Machine (PostgreSQL PITR Lab)
 date: 2026-11-30
 featured: true
+category: personal
 tags: [postgresql, pitr, pgbackrest, docker, python, fastapi, sre]
 ---
 

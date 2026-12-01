@@ -1,0 +1,26 @@
+<header class="site-nav" id="site-nav">
+  <nav class="container nav-inner" aria-label="Main">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <span class="brand-mark" aria-hidden="true">SA</span>
+      <span class="brand-name">{{ site.author.name }}</span>
+    </a>
+
+    <button class="icon-btn nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+      <i class="fas fa-bars" aria-hidden="true"></i>
+    </button>
+
+    <div class="nav-links" id="nav-links">
+      {%- assign nav_pages = site.html_pages | where_exp: "p", "p.title" | where_exp: "p", "p.weight" | sort: "weight" -%}
+      {%- for p in nav_pages %}
+      <a href="{{ p.url | relative_url }}" {% if page.url == p.url or page.collection == "projects" and p.url == "/projects/" %}aria-current="page"{% endif %}>{{ p.title }}</a>
+      {%- endfor %}
+      <span class="nav-sep" aria-hidden="true"></span>
+      <a class="icon-btn" href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+      <a class="icon-btn" href="{{ site.author.linkedin_url }}" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark mode">
+        <i class="fas fa-moon theme-icon-dark" aria-hidden="true"></i>
+        <i class="fas fa-sun theme-icon-light" aria-hidden="true"></i>
+      </button>
+    </div>
+  </nav>
+</header>

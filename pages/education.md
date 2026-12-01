@@ -1,11 +1,11 @@
 ---
 title: Education
 layout: page
+eyebrow: Education
+lead: A Master's in Business Analytics on top of an engineering degree in electronics and communication.
 weight: 4
 permalink: /education/
 ---
-
-## Education
 
 ### University of Maryland, College Park
 #### Master of Science in Business Analytics | Aug 2022 – Dec 2023

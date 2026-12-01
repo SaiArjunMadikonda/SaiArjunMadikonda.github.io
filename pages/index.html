@@ -1,0 +1,128 @@
+---
+layout: default
+permalink: /
+---
+{%- assign resume = site.static_files | where: "path", "/Resume.pdf" | first -%}
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <span class="status-pill"><span class="status-dot" aria-hidden="true"></span> SRE team at BNY · {{ site.author.location }}</span>
+        <h1>Hi, I'm <span class="grad">Sai Arjun</span>.</h1>
+        <p class="hero-role">Platform &amp; DevOps Engineer · SRE · Database Engineering</p>
+        <p class="hero-lead">I keep enterprise platforms shipping. That means GitLab CI/CD, release and UAT coordination, Control-M scheduling and SQL Server performance for an ETF and fund-processing platform of 45+ microservices.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="{{ '/projects/' | relative_url }}">View my work <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+          {%- if resume %}
+          <a class="btn btn-ghost" href="{{ '/Resume.pdf' | relative_url }}"><i class="fas fa-file-alt" aria-hidden="true"></i> Résumé</a>
+          {%- else %}
+          <a class="btn btn-ghost" href="{{ '/contact/' | relative_url }}"><i class="fas fa-paper-plane" aria-hidden="true"></i> Get in touch</a>
+          {%- endif %}
+          <a class="icon-btn" href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+          <a class="icon-btn" href="{{ site.author.linkedin_url }}" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="{{ site.author.image | relative_url }}" alt="Portrait of {{ site.author.name }}" width="380" height="475">
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat reveal"><strong>5+ yrs</strong><span>in database &amp; platform engineering</span></div>
+      <div class="stat reveal"><strong>9 pods</strong><span>release owner &amp; UAT contact</span></div>
+      <div class="stat reveal"><strong>600+ jobs</strong><span>in a Control-M migration program</span></div>
+      <div class="stat reveal"><strong>20+ services</strong><span>onboarded to GitLab CI/CD</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">What I do</p>
+        <h2>Where I spend my time</h2>
+        <p>Most problems I work on cross system boundaries: the answer sits in a pipeline log, a job schedule and a deadlock graph at once.</p>
+      </div>
+      <a class="link-arrow" href="{{ '/experience/' | relative_url }}">Full experience <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+    <div class="grid-3">
+      <div class="card focus-card reveal">
+        <div class="focus-icon"><i class="fas fa-code-branch" aria-hidden="true"></i></div>
+        <h3>CI/CD &amp; releases</h3>
+        <p>GitLab pipelines, release branches and UAT readiness for nine pods, plus fixing developers' failed jobs from the actual logs.</p>
+      </div>
+      <div class="card focus-card reveal">
+        <div class="focus-icon"><i class="fas fa-calendar-check" aria-hidden="true"></i></div>
+        <h3>Scheduling &amp; automation</h3>
+        <p>Migrating legacy schedulers to Control-M and hardening PowerShell and batch jobs so they run unattended.</p>
+      </div>
+      <div class="card focus-card reveal">
+        <div class="focus-icon"><i class="fas fa-database" aria-hidden="true"></i></div>
+        <h3>Database engineering</h3>
+        <p>Stored-procedure tuning, deadlock analysis, archival and retention, and Liquibase delivery for SQL Server and Oracle.</p>
+      </div>
+      <div class="card focus-card reveal">
+        <div class="focus-icon"><i class="fas fa-life-ring" aria-hidden="true"></i></div>
+        <h3>Resilience &amp; incidents</h3>
+        <p>Point-in-time recovery, and production triage across Splunk, OpenShift, pipelines, jobs and databases.</p>
+      </div>
+      <div class="card focus-card reveal">
+        <div class="focus-icon"><i class="fas fa-shield-alt" aria-hidden="true"></i></div>
+        <h3>Modernization &amp; security</h3>
+        <p>Java 21/25, Spring Boot and .NET 10 upgrades, plus Veracode and Sonar remediation, without changing behaviour.</p>
+      </div>
+      <div class="card focus-card reveal">
+        <div class="focus-icon"><i class="fas fa-robot" aria-hidden="true"></i></div>
+        <h3>AI-assisted engineering</h3>
+        <p>MCP tool integrations, a Git + Jira RAG knowledge service, and LLM-assisted merge-request risk checks.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Selected work</p>
+        <h2>Featured projects</h2>
+      </div>
+      <a class="link-arrow" href="{{ '/projects/' | relative_url }}">All projects <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+    {%- assign featured = site.projects | where: "featured", true | sort: "date" | reverse -%}
+    <div class="grid-3">
+      {%- for p in featured limit: 6 %}
+        {% include project-card.html project=p %}
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Toolbox</p>
+        <h2>Tech stack</h2>
+      </div>
+    </div>
+    {% include tech-stack.html %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="cta reveal">
+      <div>
+        <h2>Let's talk.</h2>
+        <p>I'm open to conversations about platform, DevOps, SRE and database engineering roles, or just swapping CI/CD and Control-M war stories.</p>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="mailto:{{ site.author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i> Email me</a>
+        <a class="btn btn-ghost" href="{{ site.author.linkedin_url }}" target="_blank" rel="noopener"><i class="fab fa-linkedin-in" aria-hidden="true"></i> LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>

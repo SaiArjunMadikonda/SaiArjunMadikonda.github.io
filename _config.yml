@@ -5,7 +5,7 @@ description         : >-
 baseurl             : ""            
 url                 : "https://saiarjunmadikonda.github.io"
 repository          : SaiArjunMadikonda/SaiArjunMadikonda.github.io   
-remote_theme        : yousinix/portfolYOU
+# Theme: custom layouts in _layouts/ (previously the portfolYOU remote theme)
 open_new_tab        : true                    
 
 
@@ -61,26 +61,6 @@ collections:
     permalink: /projects/:name
 
 
-### Disqus ###
-disqus:
-  shortname: your-short-name-disqus                     # Your website Shortname on disqus
-
-
-### Analytics ###
-analytics:
-  enabled: false                                        # Set true to enable analytics
-  google:
-    tracking_id: your-google-tracking-id
-
-
-### Buy me a coffee ###
-# See https://www.buymeacoffee.com/
-buymeacoffee:
-  enabled: false
-  username: your_username
-  color: "#007bff"
-  message: "Thank you for visiting."                    # Message to be displayed aside from the button for a few seconds.
-  description: "Support me on Buy me a coffee!"
 
 
 ### Defaults for collections ###
@@ -89,7 +69,7 @@ defaults:
       path: ""
       type: "projects"
     values:
-      layout: "page"
+      layout: "project"
 
 
 ### Exclude from processing ###

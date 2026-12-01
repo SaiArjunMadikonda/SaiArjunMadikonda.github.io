@@ -1,20 +1,20 @@
-<div class="tech-section">
-  {% for group in site.data.tech-stack %}
-  <div class="tech-category">
-    <h2>{{ group.category }}</h2>
-    <div class="tech-icons">
-      {% for item in group.items %}
-      <div class="tech-item">
-        {% if item.icon %}
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/{{ item.icon }}.svg" alt="{{ item.name }}" loading="lazy">
-        {% else %}
-        <i class="{{ item.fa | default: 'fas fa-cog' }} tech-fa" aria-hidden="true"></i>
-        {% endif %}
-        <span class="tech-name">{{ item.name }}</span>
-      </div>
-      {% endfor %}
-    </div>
-    <p class="tech-description">{{ group.description }}</p>
+<div class="stack-grid">
+  {%- for group in site.data.tech-stack %}
+  <div class="card stack-card reveal">
+    <h3>{{ group.category }}</h3>
+    <p class="muted">{{ group.description }}</p>
+    <ul class="chips">
+      {%- for item in group.items %}
+      <li class="chip">
+        {%- if item.icon -%}
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/{{ item.icon }}.svg" alt="" width="16" height="16" loading="lazy">
+        {%- else -%}
+        <i class="{{ item.fa | default: 'fas fa-cog' }}" aria-hidden="true"></i>
+        {%- endif -%}
+        <span>{{ item.name }}</span>
+      </li>
+      {%- endfor %}
+    </ul>
   </div>
-  {% endfor %}
+  {%- endfor %}
 </div>

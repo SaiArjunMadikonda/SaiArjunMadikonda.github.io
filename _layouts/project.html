@@ -1,0 +1,20 @@
+---
+layout: default
+---
+{%- assign cat = site.data.project-categories[page.category] -%}
+<header class="page-header container">
+  <a class="back-link" href="{{ '/projects/' | relative_url }}"><i class="fas fa-arrow-left" aria-hidden="true"></i> All projects</a>
+  <p class="eyebrow">{{ cat.label | default: "Project" }} · {{ page.date | date: "%Y" }}</p>
+  <h1>{{ page.title }}</h1>
+  {%- if page.tags.size > 0 %}
+  <ul class="tags">
+    {%- for tag in page.tags %}<li>{{ tag }}</li>{% endfor -%}
+  </ul>
+  {%- endif %}
+</header>
+
+<div class="container">
+  <article class="prose">
+    {{ content }}
+  </article>
+</div>

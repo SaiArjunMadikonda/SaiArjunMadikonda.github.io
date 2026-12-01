@@ -1,6 +1,7 @@
 ---
 title: Health Insurance Dashboard (Tableau + SQL)
 date: 2023-10-05
+category: academic
 tags: [dashboard, tableau, sql, healthcare]
 ---
 

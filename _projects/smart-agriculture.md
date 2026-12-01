@@ -1,6 +1,7 @@
 ---
 title: IoT Smart Agriculture System (Standalone Arduino)
 date: 2020-10-05
+category: academic
 tags: [iot, arduino, sensors, automation]
 ---
 

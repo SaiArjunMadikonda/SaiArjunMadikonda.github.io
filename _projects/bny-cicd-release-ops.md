@@ -2,6 +2,7 @@
 title: Enterprise CI/CD & Release Operations
 date: 2026-11-01
 featured: true
+category: professional
 tags: [gitlab, ci/cd, release management, uat, devops]
 ---
 

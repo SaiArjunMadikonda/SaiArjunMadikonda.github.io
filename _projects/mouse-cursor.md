@@ -1,6 +1,7 @@
 ---
 title: Mouse Control Using Hand Gestures (OpenCV)
 date: 2021-04-28
+category: academic
 tags: [opencv, computer vision, accessibility]
 ---
 
