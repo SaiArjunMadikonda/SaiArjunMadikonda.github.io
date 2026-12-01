@@ -1,0 +1,6 @@
+# Local preview only. GitHub Pages loads these plugins automatically; a local build needs them listed.
+# Use: jekyll serve --config _config.yml,_config.dev.yml
+url: "http://localhost:4000"
+plugins:
+  - jekyll-remote-theme
+  - jemoji

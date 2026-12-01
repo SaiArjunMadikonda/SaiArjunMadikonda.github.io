@@ -2,36 +2,43 @@
 layout: page
 title: About
 permalink: /about/
+weight: 1
 ---
 
 ## 👋 Hello, I'm Sai Arjun Madikonda
 
-IT professional with 4+ years operating at the intersection of data, infrastructure, and automation — designing resilient systems, streamlining DevOps workflows, and solving for scale. At Tech Mahindra and BNY Mellon, I've led enterprise-level initiatives across SQL Server environments, architected high-availability solutions, automated CI/CD pipelines with GitLab and PowerShell, and implemented real-time observability using SQL Sentry, Splunk, and SolarWinds.
+I'm a platform and DevOps engineer with 5+ years of experience supporting financial-services applications across CI/CD, releases, batch scheduling, SQL Server and production operations.
 
-Backed by a Master's in Business Analytics from the University of Maryland, I bring a data-driven mindset grounded in predictive modeling, machine learning, and advanced visualization. My academic journey has also led to multiple published papers on AI in agriculture, cryptography, and privacy-preserving data mining — bridging the gap between research and applied technology.
+At **BNY** I joined the SRE team for an ETF and fund-processing platform as an intern in 2023 and have been there full-time since January 2024. The platform runs roughly 45–50 microservices and 100+ repositories across Development, Test, UAT, Load, Automation and Production. My day-to-day spans:
 
-Whether it's optimizing performance, integrating complex systems, or just shaving seconds off a query plan, I care deeply about clean execution and meaningful outcomes. I'm always in pursuit of building smarter, faster, and more secure systems that stand up to real-world demands.
+- **Release ownership.** I'm the release owner and primary UAT contact for nine engineering pods, coordinating monthly releases, hotfixes and environment readiness.
+- **CI/CD and developer support.** I build and maintain GitLab pipelines and help developers work out *why* a job failed: code, dependency, configuration, environment or access.
+- **Scheduling and automation.** I contribute to the migration of 600+ scheduled jobs to Control-M and harden the scripts behind them so they run unattended.
+- **Database engineering.** I tune SQL Server stored procedures, investigate deadlocks, run archival and retention processes, and deliver database changes with Liquibase.
+- **Resilience and modernization.** I've worked on point-in-time recovery, Java 21/25 and .NET 10 upgrades, and application-security remediation.
+- **AI-assisted engineering.** I've contributed to MCP tool integrations, a Git/Jira knowledge service and an LLM-assisted merge-request risk assessment.
+
+Before BNY I spent two years as a database developer at **Tech Mahindra**, working on SQL Server migration, disaster recovery, replication and performance. I also hold a **Master's in Business Analytics** from the University of Maryland, and I've published research on AI in agriculture, cryptography and privacy-preserving computation.
+
+I like problems that cross system boundaries, where the answer is in a pipeline log, a Control-M schedule and a deadlock graph all at once. And I like leaving the process easier to run than I found it.
 
 ---
 
 ### 🎓 Education
 
-**University of Maryland, College Park**  
-*MS in Business Analytics (2022–2023)*  
-Key Courses: Big Data, Predictive Analytics, Python, SQL, Data Visualization
+**University of Maryland, College Park**
+*MS in Business Analytics (Aug 2022 – Dec 2023)*
+Big Data & AI, Predictive Analytics, Python, SQL, Data Visualization
 
-**GITAM University, Hyderabad**  
-*B.Tech in Electronics and Communication Engineering (2017–2021)*  
-GPA: 7.83/10
+**GITAM University, Hyderabad**
+*B.Tech in Electronics and Communication Engineering (2017–2021)*. GPA: 7.83/10
 
 ---
 
-### 🛠 Technical Skills
+<h1>Tech Stack</h1>
+{% include tech-stack.html %}
 
-**Languages:** Python, SQL, R, Java, C++, PowerShell  
-**DevOps/Cloud:** GitLab CI/CD, Shell Scripting, Secrets Mgmt, App Engine  
-**Databases:** SQL Server (2016–2019), SSIS, CDC, CT  
-**Tools:** Tableau, Power BI, SQL Sentry, SolarWinds, Splunk  
-**ML/AI Libraries:** Pandas, NumPy, scikit-learn, TensorFlow, PyTorch  
-**Embedded Systems/IoT:** Arduino, Sensors, PLC Programming  
-**Operating Systems:** Windows, Linux, Unix
+<h1>Timeline</h1>
+<div class="row">
+{% include about/timeline.html %}
+</div>

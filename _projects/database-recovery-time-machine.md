@@ -1,0 +1,26 @@
+---
+title: Database Recovery Time Machine (PostgreSQL PITR Lab)
+date: 2026-11-30
+featured: true
+tags: [postgresql, pitr, pgbackrest, docker, python, fastapi, sre]
+---
+
+A lab that demonstrates **PostgreSQL point-in-time recovery** end to end. A demo database suffers a controlled accidental deletion. The lab restores a copy to just before it in a separate, disposable instance, verifies the recovered rows, and reports what came back and how long it took.
+
+🔗 [View on GitHub](https://github.com/SaiArjunMadikonda/DRS-Database-recovery-system-)
+
+## Why I built it
+At work I collaborated on point-in-time recovery for a financial application. This is a public, independently built version of the idea, so the full workflow can be shown and tested in the open.
+
+## How it works
+1. **Scenario.** 100 orders are created, a pgBackRest base backup runs, more orders arrive, then **40 orders are accidentally deleted**. Each event is forced into its own WAL segment and recorded in a ledger.
+2. **Pre-check.** It validates the recovery target (timezone-qualified, not in the future, after a finished backup). It confirms every WAL segment needed is in the archive and that the destination is an allow-listed, isolated instance. The original database is never written to.
+3. **Restore.** A fresh container and volume run `pgbackrest restore --type=time`. PostgreSQL replays WAL up to the target and promotes.
+4. **Verify.** It compares restored order IDs with the ledger: deleted rows are back, later rows are absent, the copy is on a new timeline and shares the original's system identifier.
+5. **Report.** It records the target, the backup used, measured drill time against the **RTO** objective, the data-loss window against the **RPO** objective, excluded changes and the relevant PostgreSQL log lines.
+
+## Controlled failures
+You can hide a WAL segment to watch the pre-check catch the gap, or force the attempt and see PostgreSQL stop short of the target. Invalid targets, targets before the backup, and the original database as destination are all refused with an explanation.
+
+## Stack
+PostgreSQL 16 · pgBackRest · Docker Compose · Python · FastAPI · JavaScript dashboard · pytest · GitHub Actions CI

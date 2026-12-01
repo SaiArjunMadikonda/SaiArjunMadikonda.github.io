@@ -1,0 +1,17 @@
+<!-- Overrides the portfolYOU theme's projects index: our projects use `title`/`tags`, not `name`/`tools`. -->
+<div class="card-columns m-3 mt-5">
+  {% assign sorted_projects = site.projects | sort: "date" | reverse %}
+  {% for project in sorted_projects %}
+    {%- assign project_type  = "local" -%}
+    {%- assign project_id    = project.name | slugify -%}
+    {%- assign project_name  = project.title -%}
+    {%- if project.description -%}
+      {%- assign project_desc = project.description -%}
+    {%- else -%}
+      {%- assign project_desc = project.content | strip_html | truncate: 150 -%}
+    {%- endif -%}
+    {%- assign project_tools = project.tags -%}
+    {%- assign project_url   = project.url | relative_url -%}
+    {% include projects/project-card.html %}
+  {% endfor %}
+</div>
