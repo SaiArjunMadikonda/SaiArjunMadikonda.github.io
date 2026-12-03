@@ -32,12 +32,25 @@ As project lead I was involved across the whole lifecycle:
 
 The assessment dataset had **10,391,848 rows and 10 fields** covering item, store, state, price zone, fiscal year and week, sales dollars, sales quantity, total discount and LTS discount, for **83 products**. Each model used a narrower, question-specific subset.
 
+{% include figure.html src="/assets/img/projects/vodka/architecture.jpg" kind="diagram" caption="Project workflow: retail data → preparation → exploratory, pricing and model work → business outputs." %}
+
 ## What we found
 
 - **Sales were highly concentrated.** The top 18 products accounted for **82% of sales in 2021 and 83% in 2022**, and the top five for more than 60% each year. That told us where detailed analysis would matter most.
 - **Discounts and sales moved over fiscal weeks.** We looked for weeks where they changed together or diverged, while being careful not to read correlation as causation.
 - **Stores behaved differently.** Store-level trajectories varied widely (for example, one store recorded $7.1M in 2021 sales and another $2.1M), so a relationship in one store couldn't be assumed elsewhere.
 - **Price bands.** We grouped products below the 25th, between the 25th and 75th, and above the 75th percentile of price, as a starting point for finding comparable products.
+
+{% include figure.html src="/assets/img/projects/vodka/sales-concentration.jpg" kind="data" caption="The top 18 products accounted for 82% of sales in 2021 and 83% in 2022 (recreated from the project assessment)." %}
+
+{% include figure.html src="/assets/img/projects/vodka/avg-price-by-item.jpg" kind="screenshot" caption="Average price by item key, color-coded into groups for the price-band comparison." %}
+
+{% include figure.html src="/assets/img/projects/vodka/discount-vs-sales.jpg" kind="screenshot" caption="Total discount (top) and sales dollars (bottom) across fiscal weeks." %}
+
+<div class="fig-grid">
+{% include figure.html src="/assets/img/projects/vodka/store-101.jpg" kind="screenshot" caption="Store-level sales trajectories, highlighting store 101 ($7.13M in fiscal 2021)." %}
+{% include figure.html src="/assets/img/projects/vodka/store-531.jpg" kind="screenshot" caption="The same view highlighting store 531 ($2.15M in fiscal 2021)." %}
+</div>
 
 ## Modeling
 
@@ -51,6 +64,10 @@ The assessment dataset had **10,391,848 rows and 10 fields** covering item, stor
 | RMSE | 4.917 units | 4.748 units |
 
 We also explored a parameter grid search, neural networks, seasonal decomposition and an auto-ARIMA search as exploratory directions.
+
+{% include figure.html src="/assets/img/projects/vodka/cross-price-example.jpg" kind="illustrative" caption="How cross-price elasticity works, with hypothetical numbers that are not project findings." %}
+
+{% include figure.html src="/assets/img/projects/vodka/xgboost-flow.jpg" kind="diagram" caption="The saved XGBoost experiment: two items, a fiscal-2023 holdout, cross-item discount features and test metrics." %}
 
 ## Recommendations
 
