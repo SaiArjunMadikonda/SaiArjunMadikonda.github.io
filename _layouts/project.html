@@ -26,6 +26,13 @@ layout: default
       {%- endfor %}
     </div>
     {%- endif %}
+    {%- if page.highlights %}
+    <div class="xp-metrics project-highlights">
+      {%- for m in page.highlights %}
+      <div class="xp-metric"><strong>{{ m.value }}</strong><span>{{ m.label }}</span></div>
+      {%- endfor %}
+    </div>
+    {%- endif %}
   </div>
 </header>
 
