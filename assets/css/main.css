@@ -675,3 +675,7 @@ a.contact-primary:hover, a.contact-row:hover { text-decoration: none; transform:
   .xp-role-dot { grid-row: 1 / span 2; margin-top: 8px; }
   .xp-roles strong, .xp-role-period { grid-column: 2; }
 }
+
+/* Project key-number strip */
+.project-highlights { margin: 28px 0 0; max-width: 900px; }
+.project-highlights .xp-metric { background: var(--surface); box-shadow: var(--shadow-sm); }
