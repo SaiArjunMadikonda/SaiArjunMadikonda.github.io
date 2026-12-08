@@ -4,6 +4,7 @@ date: 2021-04-28
 category: academic
 tags: [python, opencv, computer vision, hci]
 summary: "A camera-based, hands-free pointer: Python and OpenCV color segmentation and contour tracking turn a hand's position in the video into cursor movement."
+role: "Project lead"
 org: "GITAM University"
 ---
 
@@ -19,6 +20,10 @@ A computer-vision project that lets a person **move the mouse pointer by moving 
 ## The problem
 
 A mouse or trackpad assumes the user can grip and move a device precisely. A camera that follows the hand offers a **touch-free alternative**. To make it work, the system has to find the hand reliably in every frame, turn that into a stable point, and move the cursor without jitter or accidental actions.
+
+## My role
+
+I led the development of the hand-gesture mouse-control project, bringing together the camera input, the OpenCV color-segmentation and contour-tracking workflow, and the mapping from hand movement to cursor movement.
 
 ## How it works
 

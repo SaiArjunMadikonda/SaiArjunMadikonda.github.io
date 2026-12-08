@@ -90,7 +90,7 @@ Every change went through compile and packaging, unit tests, API and integration
 
 ## Outcome
 
-Services stayed on supported runtimes and security findings were addressed **without breaking business behaviour**. I don't claim a measured drop in vulnerabilities or incidents, because there's no baseline for that.
+Services moved to supported runtimes and security findings were addressed through a tested process: **we identified compatibility and behaviour issues during testing, coordinated fixes, and revalidated the affected services before release**, as with the upgrade that was rolled back and reworked. I don't claim a measured drop in vulnerabilities or incidents, because there's no baseline for that.
 
 ## Stack
 

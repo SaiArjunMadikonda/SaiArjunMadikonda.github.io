@@ -23,7 +23,7 @@ As team lead I framed the monitoring problem and coordinated the sensor → cont
 ## How it works
 
 1. **Sense:** the ultrasonic sensor sends a pulse and times its echo off the waste surface. Distance ≈ echo time × speed of sound ÷ 2.
-2. **Calibrate:** two reference distances per bin (empty and full) turn a distance into a fill estimate: `fill % = (empty − measured) ÷ (empty − full) × 100`.
+2. **Estimate fill:** the distance reading is converted into a fill estimate. One illustrative way to do it is with two reference distances per bin (empty and full): `fill % = (empty − measured) ÷ (empty − full) × 100`. The exact calibration method used in the original prototype isn't recorded in the project materials.
 3. **Classify:** threshold logic on the Arduino converts the estimate into a status, such as normal, warning or full.
 4. **Report:** an IoT module sends the update to a remote dashboard, where bins needing attention stand out.
 
@@ -59,7 +59,7 @@ As team lead I framed the monitoring problem and coordinated the sensor → cont
 
 ## Extension: collection routing
 
-We discussed using bin status to plan collection routes, picking the bins that need service and then planning an efficient path between them. This was explored as a next step on top of reliable monitoring.
+We discussed using bin status to plan collection routes, picking the bins that need service and then planning an efficient path between them. This is an **extension** explored as a next step on top of reliable monitoring, not an implemented or measured result.
 
 <div class="fig-grid">
 {% include figure.html src="/assets/img/projects/garbage/alert-to-collection.jpg" kind="diagram" caption="From a full-bin alert to a collection visit and a follow-up reading." %}

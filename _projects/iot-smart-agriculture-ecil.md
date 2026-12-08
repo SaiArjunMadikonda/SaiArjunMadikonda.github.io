@@ -15,6 +15,10 @@ I contributed to a smart-agriculture prototype associated with **ECIL** that bro
 {% include figure.html src="/assets/img/projects/ecil/concept-field-robot.jpg" kind="ai" caption="Concept image of a field robot and weather station in a crop field." %}
 </div>
 
+## My role
+
+I was a **contributor** on this team project. The project materials describe the system as a whole and don't break down which components, code, circuit work or testing each team member handled. I can describe my specific part in conversation; it isn't listed here so that nothing is overstated.
+
 ## The problem
 
 Small farms depend on manual observation and manual effort. The project explored how low-cost embedded systems and robots could help: sensing conditions around the crop and carrying out field tasks with less hands-on work.
@@ -34,7 +38,16 @@ The system works in three layers:
 2. **Decide:** Arduino logic interprets sensor readings or incoming Bluetooth commands.
 3. **Act:** the controller drives the robot's movement or an irrigation-related action.
 
-Bluetooth control and autonomy are different operating ideas. Bluetooth carries commands from a nearby controller, while autonomy means the robot decides locally based on its program. The project explored both.
+Bluetooth control and autonomy are different operating ideas. Bluetooth carries commands from a nearby controller, while autonomy means the robot decides locally based on its program.
+
+### What's documented vs. what was explored
+
+| Area | Status in the project materials |
+|---|---|
+| DHT temperature and humidity sensing with Arduino logic | Part of the documented prototype |
+| Bluetooth-controlled robot behaviour | Described in the project |
+| Autonomous navigation and irrigation | Described as robot concepts explored in the project. The navigation method and how far it worked in the field aren't recorded |
+| Whether all features ran on one device | Not recorded |
 
 {% include figure.html src="/assets/img/projects/ecil/architecture.jpg" kind="diagram" caption="System architecture: DHT sensing → Arduino control → robot actuation → field actions, with Bluetooth remote input." %}
 

@@ -35,7 +35,7 @@ diagrams:
     rows:
       - [ { t: "AWS S3", d: "source objects" }, { t: "Stage", d: "path + access" }, { t: "COPY", d: "load data" }, { t: "Staging", d: "raw records" }, { t: "SQL", d: "check / prepare" } ]
   merge:
-    caption: "Incremental processing. The checkpoint only moves forward after reconciliation passes, so a failed run never leaves a gap."
+    caption: "Incremental processing. The watermark advances only after the load and required validation succeed. This helps prevent gaps after failed runs; late-arriving records, shared timestamps, partial writes and reruns still need explicit handling."
     rows:
       - [ { t: "New / changed rows", d: "stage + deduplicate" }, { t: "Match target", d: "business key" }, { t: "Apply changes", d: "update or insert" }, { t: "Validate + checkpoint", d: "reconcile, then advance" } ]
   star:
@@ -107,7 +107,7 @@ WHERE last_updated_at >= :window_start
   AND last_updated_at <  :window_end;
 ```
 
-A **start-inclusive, end-exclusive** window makes adjacent runs easy to reason about. The **watermark only moves forward after load and validation succeed**, so a failed run never leaves a gap. Late-arriving records and shared timestamps still need explicit handling. *(This and the other code samples on this page use illustrative names and schemas.)*
+A **start-inclusive, end-exclusive** window makes adjacent runs easy to reason about. **The watermark advances only after the load and required validation succeed.** This helps prevent gaps after failed runs. Late-arriving records, shared timestamps, partial writes and reruns still need explicit handling, so the watermark is one control among several, not a guarantee that nothing can be missed. *(This and the other code samples on this page use illustrative names and schemas.)*
 
 ## Source-to-target mapping
 
@@ -144,7 +144,7 @@ prepared = clean_orders.join(
 )
 ```
 
-**Correctness depends on grain and join cardinality.** A many-to-many join can quietly multiply rows, and a cast that fails returns null rather than an error. I check row counts before and after joins and treat cast nulls as exceptions, not valid data.
+**Correctness depends on grain and join cardinality.** A many-to-many join can quietly multiply rows. Casts need care too: **depending on Spark's configuration, an invalid cast can return null or raise an exception** (for example, when ANSI mode is enabled). The pipeline needs to validate the input and handle the configured behavior. I check row counts before and after joins, and treat unexpected nulls from a cast as exceptions to investigate, not valid data.
 
 **Deduplication with deterministic ordering:** when several versions of one record arrive, a simple `dropDuplicates` isn't enough. The pipeline needs the *latest* version, chosen with a real tie-breaker:
 
@@ -181,7 +181,7 @@ With `ON_ERROR = CONTINUE`, COPY loads the valid rows and rejects the invalid on
 ```sql
 MERGE INTO target_orders AS t
 USING (
-    SELECT order_id, amount, last_updated_at
+    SELECT order_id, amount, last_updated_at, source_sequence
     FROM staging_orders
     QUALIFY ROW_NUMBER() OVER (
         PARTITION BY order_id
@@ -189,15 +189,21 @@ USING (
     ) = 1
 ) AS s
 ON t.order_id = s.order_id
-WHEN MATCHED AND (t.last_updated_at IS NULL
-                  OR s.last_updated_at > t.last_updated_at)
-  THEN UPDATE SET amount = s.amount,
-                  last_updated_at = s.last_updated_at
-WHEN NOT MATCHED THEN INSERT (order_id, amount, last_updated_at)
-  VALUES (s.order_id, s.amount, s.last_updated_at);
+WHEN MATCHED AND (
+        t.last_updated_at IS NULL
+     OR s.last_updated_at > t.last_updated_at
+     OR (s.last_updated_at = t.last_updated_at
+         AND s.source_sequence > t.source_sequence))
+  THEN UPDATE SET amount          = s.amount,
+                  last_updated_at = s.last_updated_at,
+                  source_sequence = s.source_sequence
+WHEN NOT MATCHED THEN INSERT (order_id, amount, last_updated_at, source_sequence)
+  VALUES (s.order_id, s.amount, s.last_updated_at, s.source_sequence);
 ```
 
-This keeps **one source row per key** and only updates when the source is newer. Without deduplication, several source rows matching one target row can make the result unpredictable. MERGE helps prevent duplicate outcomes, but **it isn't a blanket guarantee of idempotency**. Reruns still need to be checked against the real target state.
+This keeps **one source row per key** and updates the target only when the source change is newer. The target retains `source_sequence` so that two changes with the **same timestamp** are still ordered: the later sequence wins. The example assumes `source_sequence` is non-null and increases for each change to a given key. If the source can't provide that guarantee, equal-timestamp changes need other ordering or change-detection logic.
+
+Without deduplication, several source rows matching one target row can make the result unpredictable. MERGE helps prevent duplicate outcomes, but **it isn't a blanket guarantee of idempotency**. It also doesn't handle deletes, or late changes that arrive after the watermark has advanced, unless the pipeline adds logic for them. Reruns still need to be checked against the real target state.
 
 | Approach | Helps when | Watch out for |
 |---|---|---|

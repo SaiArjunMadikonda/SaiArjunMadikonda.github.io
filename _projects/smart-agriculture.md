@@ -15,6 +15,10 @@ I contributed to a standalone smart-agriculture prototype built around an **Ardu
 {% include figure.html src="/assets/img/projects/arduino/concept-garden.jpg" kind="ai" caption="Concept image of sensor-driven irrigation in a raised garden bed." %}
 </div>
 
+## My role
+
+I was a **contributor** on this prototype. The project materials describe the system as a whole and don't separate my circuit, code or dashboard work from the rest of the team's, so I describe the system rather than claim specific components.
+
 ## The problem
 
 Watering by routine or by eye wastes water when soil is already wet, and stresses plants when it's dry. The project explored how a small-scale system could observe growing conditions and reduce the need for constant manual monitoring.
@@ -45,7 +49,11 @@ Watering by routine or by eye wastes water when soil is already wet, and stresse
 {% include figure.html src="/assets/img/projects/arduino/monitoring-mockup.jpg" kind="illustrative" caption="A mockup of the mobile monitoring view, with placeholder values." %}
 </div>
 
-## Lessons
+**What's documented:** soil-moisture, temperature and humidity sensing; Arduino Uno actuator logic for watering; and live readings shown in a mobile-connected view. The specific sensor models, watering thresholds and the mobile app or connection method aren't recorded.
+
+## Lessons and design recommendations
+
+The points below are general design recommendations for this kind of system. They aren't confirmed features of the original prototype.
 
 - **Calibration matters.** A raw soil reading only means something once it's related to known dry and wet conditions in the actual soil.
 - **Avoid rapid switching.** Separate on and off thresholds (hysteresis) stop a pump from chattering around one boundary.

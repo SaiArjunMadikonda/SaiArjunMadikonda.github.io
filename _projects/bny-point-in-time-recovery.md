@@ -34,6 +34,8 @@ A database replica can faithfully copy an **unwanted change** along with the goo
 
 ## The recovery problem
 
+**What kind of recovery this is.** This case study describes **application-level transaction capture and replay**, which is one part of a broader recovery process alongside the normal database restore procedures. It is different from database-native point-in-time recovery, which replays the database's own transaction log from backups. (My separate [PostgreSQL lab](/projects/database-recovery-time-machine) demonstrates that database-native approach, using backups and WAL.)
+
 When a system is restored to an earlier stable state, valid changes made after that point can be missing. A high-availability replica doesn't protect against a bad logical change, because it receives that change too. The project kept timestamped transaction information separately, so a chosen interval of activity could be found and recovered.
 
 {% include diagram.html id="arch" %}
@@ -68,8 +70,8 @@ I led the project and worked with the other engineer across the whole capability
 
 {% include diagram.html id="rpo" %}
 
-- **RPO** (recovery point objective) is how much data you can afford to lose, measured in time. The project aimed to move potential exposure from **up to 24 hours toward near-real-time capture**.
-- **RTO** (recovery time objective) is how long recovery takes. Low capture lag doesn't make recovery fast on its own, because restore, selection, replay and validation all take time.
+- **RPO** (recovery point objective) is the maximum acceptable data loss, measured in time. The reported earlier potential exposure was **up to 24 hours**. The project's **goal** was to move toward **near-real-time capture**. That is a design goal, not a measured production RPO.
+- **RTO** (recovery time objective) is the **maximum acceptable time to restore a service** after an interruption. The actual recovery duration is measured, for example in a drill, and compared with that target. Low capture lag doesn't make recovery fast on its own, because restore, selection, replay and validation all take time.
 
 To prove the result, you measure capture lag and completeness over time and run timed recovery drills. You report what was measured, not the design's intention.
 
@@ -93,4 +95,4 @@ A job finishing successfully isn't enough; the resulting business state has to b
 
 Python · Amazon S3 · REST API · React · SQL Server · audit and integrity checks
 
-*I've also built a public, independent PostgreSQL version of this idea: the [Database Recovery Time Machine](/projects/database-recovery-time-machine).*
+*Related, but different: my public [Database Recovery Time Machine](/projects/database-recovery-time-machine) is an independent PostgreSQL lab that demonstrates **database-native** PITR with backups and WAL. This BNY project used **application-level** transaction capture and replay.*

@@ -4,6 +4,7 @@ date: 2021-04-15
 category: academic
 tags: [embedded, microcontroller, proximity sensing, touchless]
 summary: "A touchless dispenser prototype: a proximity sensor and microcontroller activate an actuator that turns liquid into a fine mist, exploring lower-water handwashing."
+role: "Project lead"
 org: "GITAM University"
 ---
 
@@ -20,15 +21,22 @@ An embedded-systems prototype for **touchless handwashing**. A **proximity senso
 
 Conventional taps run water continuously and need to be touched. A touchless device that delivers **fine droplets only while hands are present** could cut water use and avoid shared contact points. Whether it actually saves water, and whether it cleans as well, are separate questions that each need their own measurement.
 
+## My role
+
+I led the touchless fog-based handwash project, bringing together proximity sensing, embedded control and fine-mist delivery in a prototype concept.
+
 ## How it works
 
 {% include figure.html src="/assets/img/projects/fog-handwash/reconstructed-architecture.jpg" kind="diagram" caption="Architecture: proximity sensing → controller → actuator → mist output, with power and liquid supply." %}
+
+The documented design uses proximity sensing, microcontroller control and an actuator that converts liquid into fine droplets:
 
 1. **Detect:** a proximity sensor signals when a hand is near
 2. **Decide:** the microcontroller reads the signal and applies the control logic
 3. **Actuate:** it switches the mist mechanism on
 4. **Deliver:** fine droplets are directed toward the hands
-5. **Stop:** output ends when the hands leave
+
+The exact activation range, timing and shutoff behaviour aren't recorded in the project materials. Stopping output when the hands leave is the intended behaviour shown in the example design below, not a confirmed record of how the prototype behaved.
 
 <div class="fig-grid">
 {% include figure.html src="/assets/img/projects/fog-handwash/illustrative-device-layout.jpg" kind="illustrative" caption="A conceptual device layout: sensor, reservoir, mist unit and nozzle (not a schematic)." %}
@@ -40,9 +48,9 @@ Conventional taps run water continuously and need to be touched. A touchless dev
 {% include figure.html src="/assets/img/projects/fog-handwash/mist-journey.jpg" kind="diagram" caption="The liquid-to-mist journey: reservoir → mist unit → outlet → hands." %}
 </div>
 
-## Control logic
+## Control logic (example design)
 
-The controller runs as a simple state machine: idle, detect, dispense, stop. It also needs defined behaviour for abnormal conditions such as a sensor failure, an empty reservoir or a loss of power.
+One clear way to structure the controller is as a simple state machine: idle, detect, dispense, stop. This is an **example design** for explaining the logic, not a confirmed record of the prototype's firmware. Any real design also needs defined behaviour for abnormal conditions such as a sensor failure, an empty reservoir or a loss of power.
 
 <div class="fig-grid">
 {% include figure.html src="/assets/img/projects/fog-handwash/example-control-flow.jpg" kind="illustrative" caption="Touchless activation as a state flow, including abnormal conditions." %}
@@ -74,7 +82,7 @@ Two claims are easy to blur together. **Water efficiency** needs a like-for-like
 - **Sensing:** distance, angle and background all affect detection, so the detection region has to be tuned
 - **Mist delivery:** droplet output and coverage vary and need consistent maintenance
 - **Power and liquid:** keep electrical and fluid components separate, and handle low or empty supply
-- **Fail safe:** a sensor fault or power loss should stop the output, not leave it running
+- **Fail safe:** a sensor fault or power loss should stop the output, not leave it running (a design requirement, not a tested result)
 
 ## Stack
 

@@ -46,7 +46,7 @@ SQL source tables feed a prepared reporting layer at a defined grain. Tableau wo
 
 ## Worked example: getting insurance KPIs right
 
-> **About this section:** the original workbook and dataset aren't available, so this walkthrough uses a small **synthetic** SQLite database with fictional members, plans and claims. It shows how I design and validate this kind of dashboard. The numbers are not findings from the project.
+> **About this section:** the original workbook and dataset aren't available. The sample database, SQL walkthrough, dashboard mockup and example values below are all **synthetic**, built from a small SQLite database of fictional members, plans and claims. They show how I design and validate this kind of dashboard. They don't represent real insurance records or measured results from the original project.
 
 **Define the grain first.** Members, plans, monthly eligibility and claims each live at a different level of detail. Coverage is counted per **member-month**, and claims are aggregated to that same grain *before* joining.
 
@@ -55,18 +55,29 @@ SQL source tables feed a prepared reporting layer at a defined grain. Tableau wo
 {% include figure.html src="/assets/img/projects/health-insurance/join-fanout.jpg" kind="illustrative" caption="Join fan-out: one member with three claims becomes three joined rows, inflating member counts." %}
 </div>
 
-**Keep the zero-claim months.** A `LEFT JOIN` from eligibility to pre-aggregated paid claims keeps every covered member-month, including months with no claims:
+**Keep the zero-claim months.** Aggregate paid claims to the member, plan and month grain *first*, then `LEFT JOIN` that result to eligibility. `COALESCE` turns "no matching claims" into a count of zero, so every eligible member-month stays in the data:
 
 ```sql
-SELECT e.member_id, e.plan_id, e.month_start,
-       COUNT(c.claim_id) AS paid_claim_count
-FROM demo_eligibility e
-LEFT JOIN demo_eligible_paid_claim c
+WITH claim_counts AS (
+    SELECT member_id,
+           plan_id,
+           month_start,
+           COUNT(DISTINCT claim_id) AS paid_claim_count
+    FROM demo_eligible_paid_claim
+    GROUP BY member_id, plan_id, month_start
+)
+SELECT e.member_id,
+       e.plan_id,
+       e.month_start,
+       COALESCE(c.paid_claim_count, 0) AS paid_claim_count
+FROM demo_eligibility AS e
+LEFT JOIN claim_counts AS c
   ON  c.member_id   = e.member_id
   AND c.plan_id     = e.plan_id
-  AND c.month_start = e.month_start
-GROUP BY e.member_id, e.plan_id, e.month_start;
+  AND c.month_start = e.month_start;
 ```
+
+**Assumptions:** `demo_eligibility` has exactly one row per member, plan and month. `demo_eligible_paid_claim` holds paid claim headers that already matched an eligible month. Counting `DISTINCT claim_id` makes the measure "paid claims" even if a claim appears on more than one row; if each row were already one claim, `COUNT(claim_id)` would give the same answer.
 
 **Name the denominator.** Eligible members, member-months, claimant rate and claims per 1,000 member-months answer different questions:
 

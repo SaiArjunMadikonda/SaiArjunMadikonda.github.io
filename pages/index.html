@@ -81,7 +81,7 @@ permalink: /
       <a class="card focus-card quick-link reveal" href="{{ '/projects/bny-modernization-appsec' | relative_url }}">
         <div class="focus-icon"><i class="fas fa-shield-alt" aria-hidden="true"></i></div>
         <h3>Modernization &amp; security</h3>
-        <p>Java 21/25, Spring Boot and .NET 10 upgrades, plus Veracode and Sonar remediation without breaking behaviour.</p>
+        <p>Java 21/25, Spring Boot and .NET 10 upgrades, plus Veracode and Sonar remediation, revalidated through testing before release.</p>
         <span class="card-cta">Case study <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
       </a>
       <a class="card focus-card quick-link reveal" href="{{ '/projects/bny-enterprise-config-migration' | relative_url }}">
@@ -129,8 +129,8 @@ permalink: /
         <h3>Open-source projects</h3>
       </div>
     </div>
-    <div class="grid-3">
-      {%- for p in oss limit: 3 %}
+    <div class="grid-2">
+      {%- for p in oss limit: 4 %}
         {% include project-card.html project=p %}
       {%- endfor %}
     </div>
