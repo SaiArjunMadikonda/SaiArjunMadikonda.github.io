@@ -8,12 +8,16 @@ role: "Project contributor"
 org: "Associated with BHEL"
 ---
 
-I contributed to an industrial-automation project associated with **BHEL** that explored a PLC-controlled car wash with water recycling. It was validated through simulation and hardware testing.
+I contributed to an industrial-automation project associated with **BHEL** that explored a PLC-controlled car wash with water recycling. The project description reports simulation and hardware testing. The exact simulation setup, the hardware that was physically tested, and the results aren't recorded in the materials I have.
 
 <div class="fig-grid">
 {% include figure.html src="/assets/img/projects/bhel/concept-bench.jpg" kind="ai" caption="Concept image of a PLC control panel and proximity sensor on a test rig." %}
 {% include figure.html src="/assets/img/projects/bhel/concept-wash-bay.jpg" kind="ai" caption="Concept image of an automated wash bay with a water-recovery tank." %}
 </div>
+
+## My role
+
+I was a **contributor** on this project. The materials don't separate my part (ladder logic, wiring, testing or documentation) from the rest of the team's, or describe BHEL's exact role beyond the project's association with it, so I don't claim more specific ownership here.
 
 ## The problem
 
@@ -24,7 +28,7 @@ A car wash coordinates several physical stages and uses a lot of water. The proj
 - **Sequence operations:** coordinate wash, rinse and dry stages from one controller
 - **Detect the vehicle:** use proximity sensing to trigger and track the cycle
 - **Reuse water:** collect and filter used wash water for a suitable reuse path
-- **Validate:** test sequence and control behaviour in simulation and on hardware
+- **Validate:** test sequence and control behaviour, reported as simulation and hardware testing
 
 ## How it works
 

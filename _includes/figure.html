@@ -8,10 +8,10 @@
   {%- when "screenshot" -%}{%- assign label = "Original project screenshot" -%}{%- assign icon = "fas fa-desktop" -%}
   {%- when "illustrative" -%}{%- assign label = "Illustrative example, not measured data" -%}{%- assign icon = "fas fa-pencil-ruler" -%}
   {%- when "proposed" -%}{%- assign label = "Proposed, not implemented" -%}{%- assign icon = "fas fa-lightbulb" -%}
-  {%- when "ai" -%}{%- assign label = "AI-generated concept image, not a photo of the prototype" -%}{%- assign icon = "fas fa-magic" -%}
+  {%- when "ai" -%}{%- assign label = "AI-generated concept image, not an original photo or screenshot" -%}{%- assign icon = "fas fa-magic" -%}
   {%- else -%}{%- assign label = "Diagram" -%}{%- assign icon = "fas fa-project-diagram" -%}
 {%- endcase -%}
 <figure class="fig fig-{{ k }}">
-<a class="fig-img" href="{{ include.src | relative_url }}" target="_blank" rel="noopener" aria-label="Open full-size image"><img src="{{ include.src | relative_url }}" alt="{{ include.alt | default: include.caption | escape }}" loading="lazy" width="1400" height="787"></a>
-<figcaption><span class="fig-kind"><i class="{{ icon }}" aria-hidden="true"></i> {{ label }}</span>{{ include.caption }}</figcaption>
+<a class="fig-img" href="{{ include.src | relative_url }}" target="_blank" rel="noopener" aria-label="Open full-size image: {{ label }}"><span class="fig-badge"><i class="{{ icon }}" aria-hidden="true"></i> {{ label }}</span><img src="{{ include.src | relative_url }}" alt="{{ label }}: {{ include.alt | default: include.caption | escape }}" loading="lazy" width="1400" height="787"></a>
+<figcaption>{{ include.caption }}</figcaption>
 </figure>

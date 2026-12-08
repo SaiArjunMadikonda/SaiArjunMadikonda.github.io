@@ -15,7 +15,7 @@ weight: 5
     <p class="lead">Papers from my undergraduate research on machine learning in agriculture, data visualization, privacy-preserving computation and cryptography.</p>
     <div class="pub-stats">
       <div><strong>{{ pubs.size }}</strong><span>papers published</span></div>
-      <div><strong>{{ scopus.size }}</strong><span>in Scopus-indexed sources</span></div>
+      <div><strong>{{ scopus.size }}</strong><span>in journals with a Scopus source record</span></div>
       <div><strong>2021</strong><span>publication year</span></div>
     </div>
   </div>
@@ -31,13 +31,15 @@ weight: 5
         <p class="pub-journal"><i class="fas fa-book" aria-hidden="true"></i> <strong>{{ p.journal }}</strong> <span class="dot-sep">·</span> {{ p.issue }}</p>
         <div class="pub-foot">
           <span class="pub-date"><i class="far fa-calendar" aria-hidden="true"></i> {{ p.date }}</span>
-          {%- if p.scopus %}<span class="pub-badge"><i class="fas fa-check-circle" aria-hidden="true"></i> Scopus-indexed source</span>{% endif %}
+          {%- if p.scopus %}<span class="pub-badge"><i class="fas fa-database" aria-hidden="true"></i> Journal has a Scopus source record</span>{% endif %}
           <ul class="tags">{% for t in p.topics %}<li>{{ t }}</li>{% endfor %}</ul>
         </div>
       </div>
       <div class="pub-links">
-        <a class="btn btn-ghost btn-sm" href="{{ p.url }}" target="_blank" rel="noopener">Journal <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
-        {%- if p.scopus %}<a class="btn btn-ghost btn-sm" href="{{ p.scopus.url }}" target="_blank" rel="noopener">Scopus <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>{% endif %}
+        {%- if p.article_url %}<a class="btn btn-primary btn-sm" href="{{ p.article_url }}" target="_blank" rel="noopener">Article <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>{% endif %}
+        {%- if p.pdf_url %}<a class="btn btn-ghost btn-sm" href="{{ p.pdf_url }}" target="_blank" rel="noopener">PDF <i class="fas fa-file-pdf" aria-hidden="true"></i></a>{% endif %}
+        <a class="btn btn-ghost btn-sm" href="{{ p.url }}" target="_blank" rel="noopener">Journal site <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+        {%- if p.scopus %}<a class="btn btn-ghost btn-sm" href="{{ p.scopus.url }}" target="_blank" rel="noopener">Scopus source <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>{% endif %}
       </div>
     </article>
     {%- endfor %}

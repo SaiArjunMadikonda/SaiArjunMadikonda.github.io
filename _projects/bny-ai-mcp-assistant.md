@@ -37,6 +37,8 @@ Engineers spend time collecting evidence from several systems before they can ex
 
 ## My role
 
+This was a **team initiative**. The team built the shared Python MCP service, its integrations and the connection to the AI client. I led the **integration and validation** work within it:
+
 - Helped the team understand and integrate **GitLab and Jira** behaviour in the MCP workflow. Splunk was part of the broader integration.
 - Tested real **failed-pipeline scenarios** end to end
 - Worked with teammates on how much engineering information to expose to an assistant, and how

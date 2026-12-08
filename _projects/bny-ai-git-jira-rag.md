@@ -62,6 +62,8 @@ The engineering challenge is bringing in new and changed records **without losin
 
 A user asks a question, the service retrieves relevant records, and the model answers using them as context. If no supporting link exists, the right answer is **"the evidence isn't there"**, not an invented connection.
 
+Retrieval improves grounding, but it **doesn't guarantee an accurate answer**: the retrieved records can be stale, incomplete or wrongly linked, and the model can still misread them. Access control is also a separate design problem. It has to be enforced on the data and the retrieval step, not assumed. The checks below are how a service like this is evaluated.
+
 ## What makes answers trustworthy
 
 | Dimension | How to check it |
@@ -71,7 +73,7 @@ A user asks a question, the service retrieves relevant records, and the model an
 | Link correctness | Verify that each claimed commit–issue relationship is real |
 | Grounding | Check the answer reflects the retrieved records |
 | Missing data | Confirm the service can say it doesn't know |
-| Access | Users only see information they're allowed to see |
+| Access | Check that users can only retrieve information they're permitted to see |
 
 ## Stack
 
