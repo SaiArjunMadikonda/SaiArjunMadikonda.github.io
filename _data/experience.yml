@@ -43,6 +43,12 @@
         - "Tuned **30+ stored procedures** and investigated **25+ deadlock and blocking cases** in basket, order and pricing workflows."
         - "Built archival with exception handling and alerts, and a parallel design across **11 databases** targeting **~8h → ~1h**."
         - "Set up and supported Liquibase CI/CD for **SQL Server and Oracle**, aligning database changes with application releases."
+    - title: Data engineering & Snowflake
+      icon: fas fa-stream
+      points:
+        - "Led batch ETL with **SQL, Python and PySpark**: ingestion into staging, then DataFrame filtering, joins, standardization and aggregation."
+        - "Loaded **S3 data into Snowflake** with stages and `COPY INTO`, reviewed rejected rows, and wrote Snowflake SQL transformations and validation."
+        - "Built **incremental MERGE** loads, data-quality checks and **source-to-target reconciliation**, and contributed to fact/dimension models."
     - title: Resilience, modernization & security
       icon: fas fa-shield-alt
       points:
@@ -55,7 +61,7 @@
         - "L1 investigation and escalation for Production, UAT and Test incidents using Splunk, OpenShift logs, pipelines, jobs and SQL diagnostics."
         - "Led integration and validation for an **MCP** service connecting an AI assistant to GitLab, Jira and Splunk, and the Python/data workflow for a **Git + Jira RAG** service."
         - "Led assessment and testing for an **LLM merge-request risk** tool, with Python tests built from historical MRs (reported use: **100+ engineers, 127 repos**)."
-  stack: [GitLab CI/CD, Control-M, SQL Server, Oracle, Liquibase, PowerShell, Python, Splunk, OpenShift, Docker, Maven, Java, Spring Boot, .NET, AWS S3, Veracode, Jira]
+  stack: [GitLab CI/CD, Control-M, SQL Server, Oracle, Snowflake, PySpark, Liquibase, PowerShell, Python, Splunk, OpenShift, Docker, Maven, Java, Spring Boot, .NET, AWS S3, Veracode, Jira]
 
 - company: Tech Mahindra
   mark: TM
