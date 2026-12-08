@@ -699,3 +699,10 @@ a.contact-primary:hover, a.contact-row:hover { text-decoration: none; transform:
 .prose .fig-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin: 1.8em 0; }
 .prose .fig-grid .fig { margin: 0; }
 @media (max-width: 640px) { .prose .fig-grid { grid-template-columns: 1fr; } }
+
+/* Narrow screens: never let wide content (tables, code) stretch a single-column layout */
+@media (max-width: 960px) {
+  .split, .split-wide-side, .about-hero, .hero-grid, .contact-wrap { grid-template-columns: minmax(0, 1fr); }
+}
+.prose table { display: block; max-width: 100%; overflow-x: auto; }
+.prose td code { white-space: nowrap; }
