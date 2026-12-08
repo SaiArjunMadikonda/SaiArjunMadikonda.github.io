@@ -10,8 +10,8 @@ permalink: /
       <div>
         <span class="status-pill"><span class="status-dot" aria-hidden="true"></span> SRE team at BNY · {{ site.author.location }}</span>
         <h1>Hi, I'm <span class="grad">Sai Arjun</span>.</h1>
-        <p class="hero-role">Platform &amp; DevOps Engineer · SRE · Database Engineering</p>
-        <p class="hero-lead">I keep enterprise platforms shipping. That means GitLab CI/CD, release and UAT coordination, Control-M scheduling and SQL Server performance for an ETF and fund-processing platform of 45+ microservices.</p>
+        <p class="hero-role">Platform &amp; DevOps Engineer · SRE · Data &amp; Database Engineering</p>
+        <p class="hero-lead">I keep an enterprise financial platform shipping and its data trustworthy. On the SRE team for an ETF and fund-processing platform of 45–50 microservices, I lead release and CI/CD operations, Control-M scheduling, SQL Server and Snowflake data work, recovery tooling and AI-assisted engineering.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="{{ '/projects/' | relative_url }}">View my work <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
           {%- if resume %}
@@ -31,8 +31,8 @@ permalink: /
     <div class="stats">
       <div class="stat reveal"><strong>5+ yrs</strong><span>in database &amp; platform engineering</span></div>
       <div class="stat reveal"><strong>9 pods</strong><span>release owner &amp; UAT contact</span></div>
-      <div class="stat reveal"><strong>600+ jobs</strong><span>in a Control-M migration program</span></div>
-      <div class="stat reveal"><strong>20+ services</strong><span>onboarded to GitLab CI/CD</span></div>
+      <div class="stat reveal"><strong>600+ jobs</strong><span>in a Control-M migration program (reported)</span></div>
+      <div class="stat reveal"><strong>10</strong><span>detailed BNY case studies</span></div>
     </div>
   </div>
 </section>
@@ -43,41 +43,65 @@ permalink: /
       <div>
         <p class="eyebrow">What I do</p>
         <h2>Where I spend my time</h2>
-        <p>Most problems I work on cross system boundaries: the answer sits in a pipeline log, a job schedule and a deadlock graph at once.</p>
+        <p>Most problems I work on cross system boundaries: the answer sits in a pipeline log, a job schedule and a deadlock graph at once. Each card links to the full case study.</p>
       </div>
       <a class="link-arrow" href="{{ '/experience/' | relative_url }}">Full experience <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
     </div>
     <div class="grid-3">
-      <div class="card focus-card reveal">
+      <a class="card focus-card quick-link reveal" href="{{ '/projects/bny-cicd-release-ops' | relative_url }}">
         <div class="focus-icon"><i class="fas fa-code-branch" aria-hidden="true"></i></div>
         <h3>CI/CD &amp; releases</h3>
-        <p>GitLab pipelines, release branches and UAT readiness for nine pods, plus fixing developers' failed jobs from the actual logs.</p>
-      </div>
-      <div class="card focus-card reveal">
+        <p>Release owner for nine pods: GitLab pipelines, Liquibase, UAT readiness, and fixing failed jobs from the actual logs.</p>
+        <span class="card-cta">Case study <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+      </a>
+      <a class="card focus-card quick-link reveal" href="{{ '/projects/bny-controlm-migration' | relative_url }}">
         <div class="focus-icon"><i class="fas fa-calendar-check" aria-hidden="true"></i></div>
         <h3>Scheduling &amp; automation</h3>
-        <p>Migrating legacy schedulers to Control-M and hardening PowerShell and batch jobs so they run unattended.</p>
-      </div>
-      <div class="card focus-card reveal">
+        <p>ESP-to-Control-M migration, dependency chains, and scripts hardened to run unattended with safe reruns.</p>
+        <span class="card-cta">Case study <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+      </a>
+      <a class="card focus-card quick-link reveal" href="{{ '/projects/bny-archival-sql-performance' | relative_url }}">
         <div class="focus-icon"><i class="fas fa-database" aria-hidden="true"></i></div>
         <h3>Database engineering</h3>
-        <p>Stored-procedure tuning, deadlock analysis, archival and retention, and Liquibase delivery for SQL Server and Oracle.</p>
-      </div>
-      <div class="card focus-card reveal">
-        <div class="focus-icon"><i class="fas fa-life-ring" aria-hidden="true"></i></div>
-        <h3>Resilience &amp; incidents</h3>
-        <p>Point-in-time recovery, and production triage across Splunk, OpenShift, pipelines, jobs and databases.</p>
-      </div>
-      <div class="card focus-card reveal">
+        <p>Archival and retention, a parallel 11-database design, and stored-procedure and deadlock investigation.</p>
+        <span class="card-cta">Case study <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+      </a>
+      <a class="card focus-card quick-link reveal" href="{{ '/projects/bny-data-engineering-snowflake' | relative_url }}">
+        <div class="focus-icon"><i class="fas fa-stream" aria-hidden="true"></i></div>
+        <h3>Data engineering</h3>
+        <p>Batch ETL with SQL, Python and PySpark, S3-to-Snowflake loading, incremental MERGE and reconciliation.</p>
+        <span class="card-cta">Case study <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+      </a>
+      <a class="card focus-card quick-link reveal" href="{{ '/projects/bny-point-in-time-recovery' | relative_url }}">
+        <div class="focus-icon"><i class="fas fa-history" aria-hidden="true"></i></div>
+        <h3>Recovery &amp; resilience</h3>
+        <p>Point-in-time recovery: transaction capture to S3, replay tooling, and audit and integrity checks.</p>
+        <span class="card-cta">Case study <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+      </a>
+      <a class="card focus-card quick-link reveal" href="{{ '/projects/bny-modernization-appsec' | relative_url }}">
         <div class="focus-icon"><i class="fas fa-shield-alt" aria-hidden="true"></i></div>
         <h3>Modernization &amp; security</h3>
-        <p>Java 21/25, Spring Boot and .NET 10 upgrades, plus Veracode and Sonar remediation, without changing behaviour.</p>
-      </div>
-      <div class="card focus-card reveal">
+        <p>Java 21/25, Spring Boot and .NET 10 upgrades, plus Veracode and Sonar remediation without breaking behaviour.</p>
+        <span class="card-cta">Case study <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+      </a>
+      <a class="card focus-card quick-link reveal" href="{{ '/projects/bny-enterprise-config-migration' | relative_url }}">
+        <div class="focus-icon"><i class="fas fa-random" aria-hidden="true"></i></div>
+        <h3>Configuration migration</h3>
+        <p>An organization-wide domain change delivered as coordinated waves of merge requests across 50+ repositories.</p>
+        <span class="card-cta">Case study <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+      </a>
+      <a class="card focus-card quick-link reveal" href="{{ '/projects/bny-ai-mcp-assistant' | relative_url }}">
         <div class="focus-icon"><i class="fas fa-robot" aria-hidden="true"></i></div>
         <h3>AI-assisted engineering</h3>
-        <p>MCP tool integrations, a Git + Jira RAG knowledge service, and LLM-assisted merge-request risk checks.</p>
-      </div>
+        <p>An MCP assistant for GitLab, Jira and Splunk, a Git + Jira RAG service, and LLM merge-request risk checks.</p>
+        <span class="card-cta">Case study <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+      </a>
+      <a class="card focus-card quick-link reveal" href="{{ '/experience/' | relative_url }}">
+        <div class="focus-icon"><i class="fas fa-life-ring" aria-hidden="true"></i></div>
+        <h3>Production support</h3>
+        <p>First-line incident triage across Splunk, OpenShift, pipelines, Control-M jobs and SQL Server diagnostics.</p>
+        <span class="card-cta">Experience <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+      </a>
     </div>
   </div>
 </section>
@@ -87,13 +111,26 @@ permalink: /
     <div class="section-head">
       <div>
         <p class="eyebrow">Selected work</p>
-        <h2>Featured projects</h2>
+        <h2>Featured case studies</h2>
+        <p>Platform, data and AI work from the SRE team at BNY, with internal names left out.</p>
       </div>
       <a class="link-arrow" href="{{ '/projects/' | relative_url }}">All projects <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
     </div>
-    {%- assign featured = site.projects | where: "featured", true | sort: "date" | reverse -%}
+    {%- assign pro = site.projects | where: "category", "professional" | sort: "date" | reverse -%}
+    {%- assign oss = site.projects | where: "category", "personal" | sort: "date" | reverse -%}
     <div class="grid-3">
-      {%- for p in featured limit: 6 %}
+      {%- for p in pro limit: 6 %}
+        {% include project-card.html project=p %}
+      {%- endfor %}
+    </div>
+    <div class="section-head subhead">
+      <div>
+        <p class="eyebrow"><i class="fab fa-github" aria-hidden="true"></i> Built in the open</p>
+        <h3>Open-source projects</h3>
+      </div>
+    </div>
+    <div class="grid-3">
+      {%- for p in oss limit: 3 %}
         {% include project-card.html project=p %}
       {%- endfor %}
     </div>
