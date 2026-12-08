@@ -20,12 +20,12 @@
   to: Dec 2023
   detail: Big Data and AI, Data Mining and Predictive Analytics, Python for Data Analysis, Data Visualization, Database Management Systems, Price Optimization and Revenue Management.
 
-- title: Database Developer
+- title: Data Analyst / Database Administrator
   org: Tech Mahindra, Hyderabad
   kind: work
-  from: Nov 2020
-  to: Jun 2022
-  detail: SQL Server migration PoCs, log shipping for DR, replication, partitioning and archiving, TDE, SSIS, CDC/CT and query tuning, plus on-call DBA support.
+  from: Jun 2020
+  to: Jul 2022
+  detail: Key contributor on healthcare data integration and operational reporting for a multi-hospital client, SQL Server high availability, DR and replication, a SQL Server 2016 migration PoC and 2019 readiness evaluation, performance monitoring and VBScript health checks, and partitioning, archiving, TDE, SSIS and CDC/CT.
 
 - title: B.Tech in Electronics & Communication Engineering
   org: GITAM University, Hyderabad · GPA 7.83/10

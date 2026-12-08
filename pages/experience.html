@@ -76,22 +76,27 @@ weight: 2
 </section>
 
 {%- assign pro = site.projects | where: "category", "professional" | sort: "date" | reverse -%}
-<section class="section section-alt">
+{%- assign groups = "BNY|BNY case studies|Release, scheduling, database, data-pipeline, recovery, modernization and AI-tooling work from the SRE team.;Tech Mahindra|Tech Mahindra case studies|SQL Server administration, healthcare reporting, availability and recovery, migration readiness, performance and data lifecycle work." | split: ";" -%}
+{%- for g in groups %}
+{%- assign parts = g | split: "|" -%}
+{%- assign items = pro | where: "org", parts[0] -%}
+<section class="section {% cycle 'section-alt', '' %}">
   <div class="container">
     <div class="section-head">
       <div>
-        <p class="eyebrow"><i class="fas fa-briefcase" aria-hidden="true"></i> {{ pro.size }} case studies</p>
-        <h2>BNY case studies</h2>
-        <p>Each one covers the problem, my role, the architecture and what changed, with internal system names left out.</p>
+        <p class="eyebrow"><i class="fas fa-briefcase" aria-hidden="true"></i> {{ items.size }} case studies</p>
+        <h2>{{ parts[1] }}</h2>
+        <p>{{ parts[2] }} Client and internal system names are left out.</p>
       </div>
       <a class="link-arrow" href="{{ '/projects/' | relative_url }}">All projects <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
     </div>
     <div class="grid-3">
-      {%- for p in pro %}
+      {%- for p in items %}
         {% include project-card.html project=p %}
       {%- endfor %}
     </div>
   </div>
 </section>
+{%- endfor %}
 
 {% include cta.html title="Want to go deeper?" text="I'm happy to walk through any of these in a conversation: the constraints, the trade-offs and what I'd do differently." %}
