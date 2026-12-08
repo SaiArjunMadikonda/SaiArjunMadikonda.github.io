@@ -1,11 +1,11 @@
 ---
 title: "Indian Food Analytics: Tableau Storytelling"
-date: 2021-03-22
+date: 2023-05-01
 category: academic
 tags: [tableau, data visualization, calculated fields, storytelling]
 summary: "Led a Tableau project turning 252 Indian dishes into an interactive story across region, flavor, diet, meal course, prep time and ratings."
 role: "Project lead (academic team)"
-org: "Academic team project"
+org: "University of Maryland"
 highlights:
   - { value: "252", label: "dishes in the Tableau extract" }
   - { value: "24 → 6", label: "state labels grouped into project regions" }
