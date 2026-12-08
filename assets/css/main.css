@@ -802,3 +802,14 @@ a.contact-primary:hover, a.contact-row:hover { text-decoration: none; transform:
 
 /* Publications: let the link buttons wrap on narrow screens */
 @media (max-width: 760px) { .pub-links { flex-wrap: wrap; } }
+
+/* Image-type label as a strip directly above the image, so it never covers chart titles or
+   printed example labels, and is still the first thing a reader sees */
+.fig-badge {
+  position: static; max-width: none; width: 100%;
+  border-radius: 0; border: 0; box-shadow: none;
+  padding: 7px 12px; font-size: 0.7rem;
+}
+@media (max-width: 640px) {
+  .fig-badge { padding: 6px 10px; font-size: 0.64rem; }
+}

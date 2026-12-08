@@ -88,33 +88,52 @@
 - company: Tech Mahindra
   mark: TM
   location: Hyderabad, India
-  period: Nov 2020 – Jun 2022
+  period: Jun 2020 – Jul 2022
   roles:
-    - title: Database Developer
-      period: Nov 2020 – Jun 2022
+    - title: Data Analyst / Database Administrator
+      period: Jun 2020 – Jul 2022
   summary: >-
-    Database development and administration for enterprise SQL Server estates: migration,
-    disaster recovery, replication, security and performance, with on-call support.
+    Key contributor on enterprise SQL Server environments and data reporting: healthcare
+    data integration and operational reporting for a multi-hospital client, high availability
+    and disaster recovery, migration readiness, performance monitoring, and data lifecycle and
+    security, with on-call support and cross-team escalation.
+  metrics:
+    - { value: "5", label: "detailed case studies on this site" }
+    - { value: "SQL Server", label: "2016 migration PoC and 2019 readiness evaluation" }
   areas:
-    - title: Migration & disaster recovery
+    - title: Healthcare data integration & reporting
+      icon: fas fa-hospital
+      link: /projects/techm-healthcare-reporting
+      points:
+        - "Key contributor to data integration and operational reporting for a **multi-hospital healthcare client**."
+        - "Prepared reporting data with **SQL Server and T-SQL**, and developed and supported **SSIS** packages."
+        - "Supported validation of reports against source data and investigated discrepancies with users and teams."
+    - title: High availability, DR & replication
       icon: fas fa-server
+      link: /projects/techm-sql-ha-dr-replication
       points:
-        - "Led a SQL Server 2016 migration proof of concept and evaluated SQL Server 2019 for enterprise readiness."
-        - "Implemented Log Shipping for DR, plus Transactional and Snapshot Replication."
-        - "Installed, configured, upgraded and patched SQL Server instances across environments."
-    - title: Data engineering & security
-      icon: fas fa-lock
+        - "Implemented and supported **Log Shipping**; configured and supported **Always On Availability Groups**."
+        - "Supported **Snapshot and Transactional Replication**, including monitoring and troubleshooting."
+        - "Worked with backups and recovery (including **Rubrik**), recovery validation and DR activities."
+    - title: Migration, upgrades & readiness
+      icon: fas fa-sync-alt
+      link: /projects/techm-sql-migration-readiness
       points:
-        - "Designed table partitioning and archiving; implemented Transparent Data Encryption."
-        - "Built and maintained SSIS packages; implemented Change Data Capture and Change Tracking."
-    - title: Performance & monitoring
+        - "Worked on a **SQL Server 2016 migration proof of concept**."
+        - "Evaluated **SQL Server 2019** for enterprise readiness (a separate piece of work)."
+        - "Supported SQL Server installation, configuration, upgrades and patching across environments."
+    - title: Performance monitoring & health checks
       icon: fas fa-tachometer-alt
+      link: /projects/techm-sql-performance-monitoring
       points:
-        - "Tuned slow queries with execution plans; managed missing, unused and duplicate indexes."
-        - "Automated daily health-check reports with VBScript; monitored with SQL Sentry and SolarWinds."
-    - title: Operations & support
-      icon: fas fa-headset
+        - "Investigated slow queries; reviewed execution plans and **missing, unused and duplicate indexes**."
+        - "Monitored with **SQL Sentry, Database Performance Analyzer, SolarWinds** and SSMS; supported DBCC and capacity checks."
+        - "Automated a **daily health-check report with VBScript**."
+    - title: Data lifecycle, security & movement
+      icon: fas fa-lock
+      link: /projects/techm-sql-data-lifecycle-security
       points:
-        - "Managed backups (including Rubrik), storage capacity and maintenance plans."
-        - "On-call DBA support, and escalations with Microsoft support for high-severity issues."
-  stack: [SQL Server, SSIS, T-SQL, Log Shipping, Replication, TDE, CDC/CT, VBScript, SQL Sentry, SolarWinds, Rubrik]
+        - "Built and maintained **SSIS** packages for data movement and integration."
+        - "Worked on **table partitioning and archiving**; implemented and supported **Transparent Data Encryption**."
+        - "Worked with **Change Data Capture and Change Tracking**."
+  stack: [SQL Server, T-SQL, SSIS, Log Shipping, Always On AG, Replication, Rubrik, TDE, CDC/CT, SQL Sentry, DPA, SolarWinds, SSMS, VBScript]
