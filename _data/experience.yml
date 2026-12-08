@@ -42,19 +42,19 @@
       points:
         - "Tuned **30+ stored procedures** and investigated **25+ deadlock and blocking cases** in basket, order and pricing workflows."
         - "Built archival with exception handling and alerts, and a parallel design across **11 databases** targeting **~8h → ~1h**."
-        - "Delivered SQL Server and Oracle changes with Liquibase across **30+ microservices**."
+        - "Set up and supported Liquibase CI/CD for **SQL Server and Oracle**, aligning database changes with application releases."
     - title: Resilience, modernization & security
       icon: fas fa-shield-alt
       points:
-        - "Point-in-time recovery for a 15-module ETF basket app: S3 transaction capture and replay, cutting data-loss exposure from **up to 24h to near real time**."
-        - "Java 17 → 21 → 25, Spring Boot 4.1 and .NET 8 → 10 upgrades; **26 AppSec remediation items** (Veracode, CORS, log injection)."
-        - "Enterprise domain migration: **100+ merge requests across 50+ repositories**."
+        - "Led a two-engineer **point-in-time recovery** initiative for an ETF basket app: timestamped capture to S3 and replay, aiming to move data-loss exposure from **up to 24h toward near real time**."
+        - "Service-specific Java (17 → 21, 21 → 25), Spring Boot and .NET 8 → 10 upgrades; **26 AppSec remediation items** (Veracode, CORS, log sanitization)."
+        - "Enterprise domain migration: **101 visible migration MRs (79 merged)** in a broader **50+ repository** effort."
     - title: Production support & AI tooling
       icon: fas fa-life-ring
       points:
         - "L1 investigation and escalation for Production, UAT and Test incidents using Splunk, OpenShift logs, pipelines, jobs and SQL diagnostics."
-        - "Tested an MCP integration that lets an AI agent explain GitLab pipeline failures, and contributed to a Git + Jira RAG service."
-        - "Wrote Python tests for an LLM merge-request risk assessment used by **100+ engineers across 127 repos**."
+        - "Led integration and validation for an **MCP** service connecting an AI assistant to GitLab, Jira and Splunk, and the Python/data workflow for a **Git + Jira RAG** service."
+        - "Led assessment and testing for an **LLM merge-request risk** tool, with Python tests built from historical MRs (reported use: **100+ engineers, 127 repos**)."
   stack: [GitLab CI/CD, Control-M, SQL Server, Oracle, Liquibase, PowerShell, Python, Splunk, OpenShift, Docker, Maven, Java, Spring Boot, .NET, AWS S3, Veracode, Jira]
 
 - company: Tech Mahindra

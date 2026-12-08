@@ -1,0 +1,49 @@
+{%- comment -%}
+  Renders a diagram defined in the page's front matter:  {% include diagram.html id="arch" %}
+  page.diagrams[id] fields:
+    type:    flow (default) | fanout | bands | compare
+    caption: text under the diagram
+    flow:    rows: [[{t, d}, ...], ...]    boxes joined by arrows; each row is one line
+    fanout:  root: {t, d}; nodes: [{t, d}]; note
+    bands:   bands: [{range, label, d, tone}]   tone = hi | mid | lo
+    compare: bars: [{label, value, pct, tone, note}]
+{%- endcomment -%}
+{%- assign dg = page.diagrams[include.id] -%}
+{%- assign dtype = dg.type | default: "flow" -%}
+<figure class="dgm dgm-{{ dtype }}">
+  {%- if dtype == "flow" %}
+  {%- for row in dg.rows %}
+  <ol class="dgm-row">
+    {%- for n in row %}
+    <li class="dgm-node"><strong>{{ n.t }}</strong>{% if n.d %}<span>{{ n.d }}</span>{% endif %}</li>
+    {%- endfor %}
+  </ol>
+  {%- endfor %}
+  {%- elsif dtype == "fanout" %}
+  <div class="dgm-root dgm-node"><strong>{{ dg.root.t }}</strong>{% if dg.root.d %}<span>{{ dg.root.d }}</span>{% endif %}</div>
+  <div class="dgm-branches">
+    {%- for n in dg.nodes %}
+    <div class="dgm-node"><strong>{{ n.t }}</strong>{% if n.d %}<span>{{ n.d }}</span>{% endif %}</div>
+    {%- endfor %}
+  </div>
+  {%- if dg.note %}<p class="dgm-note">{{ dg.note }}</p>{% endif %}
+  {%- elsif dtype == "bands" %}
+  <div class="dgm-bands">
+    {%- for b in dg.bands %}
+    <div class="dgm-band tone-{{ b.tone }}"><span class="dgm-range">{{ b.range }}</span><strong>{{ b.label }}</strong>{% if b.d %}<span>{{ b.d }}</span>{% endif %}</div>
+    {%- endfor %}
+  </div>
+  {%- elsif dtype == "compare" %}
+  <div class="dgm-bars">
+    {%- for b in dg.bars %}
+    <div class="dgm-bar-row">
+      <span class="dgm-bar-label">{{ b.label }}</span>
+      <span class="dgm-bar-track"><span class="dgm-bar tone-{{ b.tone }}" style="width: {{ b.pct }}%"></span></span>
+      <span class="dgm-bar-value">{{ b.value }}</span>
+    </div>
+    {%- if b.note %}<p class="dgm-bar-note">{{ b.note }}</p>{% endif %}
+    {%- endfor %}
+  </div>
+  {%- endif %}
+  <figcaption><span class="fig-kind"><i class="fas fa-project-diagram" aria-hidden="true"></i> Diagram</span>{{ dg.caption }}</figcaption>
+</figure>
