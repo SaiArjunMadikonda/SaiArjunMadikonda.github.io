@@ -768,3 +768,16 @@ a.contact-primary:hover, a.contact-row:hover { text-decoration: none; transform:
 
 .prose .dgm-row { padding-left: 0; margin-bottom: 0; }
 .prose .dgm-row li::marker { content: none; }
+
+/* Experience: link from each area to its case study */
+.xp-area-link { display: inline-flex; align-items: center; gap: 6px; margin-top: 10px; font-size: 0.86rem; font-weight: 600; }
+.xp-area-link i { font-size: 0.75rem; transition: transform .15s ease; }
+.xp-area-link:hover { text-decoration: none; }
+.xp-area-link:hover i { transform: translateX(3px); }
+
+/* Home: linked focus cards and sub-heading between featured groups */
+.focus-card.quick-link { display: flex; flex-direction: column; }
+.focus-card.quick-link p { flex: 1; }
+.focus-card .card-cta { margin-top: 14px; }
+.section-head.subhead { margin: 48px 0 20px; }
+.section-head.subhead h3 { font-size: 1.35rem; font-weight: 800; }

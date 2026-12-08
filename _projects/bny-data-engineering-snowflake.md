@@ -1,6 +1,6 @@
 ---
 title: Data Engineering, ETL & Snowflake
-date: 2026-04-01
+date: 2026-08-15
 featured: true
 category: professional
 tags: [pyspark, snowflake, aws s3, sql, data quality]

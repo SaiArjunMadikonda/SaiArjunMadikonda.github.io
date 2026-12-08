@@ -11,57 +11,79 @@
       period: Jun 2023 – Dec 2023
   summary: >-
     SRE team for an ETF and fund-processing platform covering basket operations, pricing,
-    pre- and post-order processing, shared services and reporting. Roughly 45–50 microservices
+    pre- and post-order processing, shared services and reporting: roughly 45–50 microservices
     and 100+ repositories across Development, Test, UAT, Load, Automation and Production.
+    I've been project lead and hands-on engineer across release operations, scheduling,
+    database and data engineering, recovery, modernization and AI-assisted engineering tools.
   metrics:
-    - { value: "9", label: "engineering pods I own releases for" }
-    - { value: "600+", label: "jobs in the Control-M migration program" }
-    - { value: "30+", label: "stored procedures tuned" }
-    - { value: "100+", label: "merge requests in an enterprise config migration" }
+    - { value: "9 pods", label: "release owner and primary UAT contact" }
+    - { value: "12 + 5+", label: "monthly releases and hotfixes coordinated (reported period)" }
+    - { value: "600+", label: "jobs in the Control-M migration program (reported)" }
+    - { value: "10", label: "detailed case studies on this site" }
   areas:
-    - title: Release management & UAT
+    - title: Release management, CI/CD & UAT
       icon: fas fa-rocket
+      link: /projects/bny-cicd-release-ops
       points:
-        - "Release owner and primary UAT contact for **nine pods**: coordinated **12 monthly releases and 5+ hotfixes**, including sequencing, freezes and stabilization."
-        - "Prepared Test, UAT, Load and Automation environments; compared Load against UAT to close readiness gaps."
-        - "Created, protected and merged monthly release branches across repositories."
-    - title: GitLab CI/CD & developer support
-      icon: fas fa-code-branch
-      points:
-        - "Set up repositories and pipelines for **20+ services and interfaces** (Java, .NET, UI), plus daily Test deployments."
-        - "Troubleshoot failed pipelines from the real job output, then verify the rerun with the owning team."
-        - "Work across GitLab CI YAML templates, Maven, Docker, Sonar gates and compliance stages."
+        - "Release owner and primary UAT contact for **nine pods**; coordinated **12 monthly releases and 5+ hotfixes**: sequencing, freezes and stabilization."
+        - "Built and supported GitLab pipelines for **20+ services and interfaces**; troubleshoot failures from the real job output."
+        - "Supported **Liquibase** delivery for SQL Server and Oracle; prepared and compared UAT, Load and Automation environments."
     - title: Control-M migration & job reliability
       icon: fas fa-calendar-check
+      link: /projects/bny-controlm-migration
       points:
-        - "Coordinated migration work in a program moving **600+ jobs** from ESP and Windows Task Scheduler to Control-M."
-        - "Removed interactive prompts that hung batch jobs, and moved credentials out of **15 maintenance scripts**."
-        - "Investigated failed and long-running jobs, schedules, agents and file watchers."
-    - title: Database engineering
+        - "Led migration work moving scheduled financial and database workloads from **ESP to Control-M** in a reported **600+ job** program."
+        - "Reviewed schedules, dependencies, agents and scripts; fixed jobs hanging on interactive `PAUSE` prompts."
+        - "Validated reruns and recovery to reduce duplicate-processing risk; recorded credential hardening for **15 scripts**."
+    - title: SQL Server archival & performance
       icon: fas fa-database
+      link: /projects/bny-archival-sql-performance
       points:
-        - "Tuned **30+ stored procedures** and investigated **25+ deadlock and blocking cases** in basket, order and pricing workflows."
-        - "Built archival with exception handling and alerts, and a parallel design across **11 databases** targeting **~8h → ~1h**."
-        - "Set up and supported Liquibase CI/CD for **SQL Server and Oracle**, aligning database changes with application releases."
-    - title: Data engineering & Snowflake
+        - "Archival and retention workflows with exception handling, alerts and a source-to-archive **schema-comparison utility**."
+        - "Parallel Control-M archive design across **11 databases**, targeting **~8h → ~1h** (design target)."
+        - "Investigated stored procedures, blocking and deadlocks (reported **30+ procedures, 25+ cases**)."
+    - title: Data engineering, ETL & Snowflake
       icon: fas fa-stream
+      link: /projects/bny-data-engineering-snowflake
       points:
-        - "Led batch ETL with **SQL, Python and PySpark**: ingestion into staging, then DataFrame filtering, joins, standardization and aggregation."
-        - "Loaded **S3 data into Snowflake** with stages and `COPY INTO`, reviewed rejected rows, and wrote Snowflake SQL transformations and validation."
-        - "Built **incremental MERGE** loads, data-quality checks and **source-to-target reconciliation**, and contributed to fact/dimension models."
-    - title: Resilience, modernization & security
+        - "Led batch ETL with **SQL, Python and PySpark**: ingestion into staging, then filtering, joins, standardization and aggregation."
+        - "Loaded **S3 data into Snowflake** with stages and `COPY INTO`; wrote SQL transformations, validation and **incremental MERGE**."
+        - "Data-quality checks, **source-to-target reconciliation** and fact/dimension modeling."
+    - title: Point-in-time recovery
+      icon: fas fa-history
+      link: /projects/bny-point-in-time-recovery
+      points:
+        - "Led a two-engineer recovery initiative for an ETF basket application: timestamped transaction capture to **Amazon S3**."
+        - "REST API, React dashboard and replay workflow to recover a selected window, with audit and integrity checks."
+        - "Goal: move potential data-loss exposure from **up to 24h toward near real time**."
+    - title: Java / .NET modernization & AppSec
       icon: fas fa-shield-alt
+      link: /projects/bny-modernization-appsec
       points:
-        - "Led a two-engineer **point-in-time recovery** initiative for an ETF basket app: timestamped capture to S3 and replay, aiming to move data-loss exposure from **up to 24h toward near real time**."
-        - "Service-specific Java (17 → 21, 21 → 25), Spring Boot and .NET 8 → 10 upgrades; **26 AppSec remediation items** (Veracode, CORS, log sanitization)."
-        - "Enterprise domain migration: **101 visible migration MRs (79 merged)** in a broader **50+ repository** effort."
-    - title: Production support & AI tooling
+        - "Service-specific **Java (17 → 21, 21 → 25)**, Spring Boot and **.NET 8 → 10** upgrades across a reported ~16 Java and ~9 .NET services."
+        - "Fixed compiler, dependency, runner and runtime breaks; validated through pipelines, APIs and UAT."
+        - "**26 AppSec items**: Veracode SAST/SCA, log sanitization, CORS and Sonar quality gates."
+    - title: Enterprise configuration migration
+      icon: fas fa-random
+      link: /projects/bny-enterprise-config-migration
+      points:
+        - "Found legacy references across application, build, integration and scheduler configuration."
+        - "Delivered updates in coordinated waves: **101 visible migration MRs (79 merged)** in a **50+ repository** effort."
+        - "Separated build-time and runtime failures; aligned release and main branches."
+    - title: AI-assisted engineering
+      icon: fas fa-robot
+      link: /projects/bny-ai-mcp-assistant
+      points:
+        - "**MCP assistant:** led integration and validation connecting an AI assistant to GitLab, Jira and Splunk, checking answers against job logs."
+        - "**Git + Jira RAG:** led the Python, pyodbc and SQL Server data workflow with scheduled Control-M refresh."
+        - "**MR risk assessment:** led assessment and Python tests on historical MRs (reported use: **100+ engineers, 127 repos**)."
+    - title: Production support
       icon: fas fa-life-ring
       points:
-        - "L1 investigation and escalation for Production, UAT and Test incidents using Splunk, OpenShift logs, pipelines, jobs and SQL diagnostics."
-        - "Led integration and validation for an **MCP** service connecting an AI assistant to GitLab, Jira and Splunk, and the Python/data workflow for a **Git + Jira RAG** service."
-        - "Led assessment and testing for an **LLM merge-request risk** tool, with Python tests built from historical MRs (reported use: **100+ engineers, 127 repos**)."
-  stack: [GitLab CI/CD, Control-M, SQL Server, Oracle, Snowflake, PySpark, Liquibase, PowerShell, Python, Splunk, OpenShift, Docker, Maven, Java, Spring Boot, .NET, AWS S3, Veracode, Jira]
+        - "L1 investigation and escalation for Production, UAT and Test incidents."
+        - "Traced failures across Splunk and OpenShift logs, pipelines, Control-M jobs and SQL Server diagnostics."
+        - "Coordinated fixes and validation with application, database, infrastructure and scheduling owners."
+  stack: [GitLab CI/CD, Liquibase, Control-M, PowerShell, SQL Server, Oracle, Python, PySpark, Snowflake, AWS S3, React, Java, Spring Boot, .NET, Veracode, Splunk, OpenShift, Docker, Maven, MCP, Jira]
 
 - company: Tech Mahindra
   mark: TM
