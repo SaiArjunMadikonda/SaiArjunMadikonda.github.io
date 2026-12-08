@@ -31,6 +31,8 @@
     - { name: Oracle, icon: oracle/oracle-original }
     - { name: Liquibase, icon: liquibase/liquibase-original }
     - { name: SSIS, fa: fas fa-exchange-alt }
+    - { name: Snowflake, fa: fas fa-snowflake }
+    - { name: PySpark, icon: apachespark/apachespark-original }
     - { name: Kafka, icon: apachekafka/apachekafka-original }
     - { name: AWS S3, icon: amazonwebservices/amazonwebservices-original }
 
