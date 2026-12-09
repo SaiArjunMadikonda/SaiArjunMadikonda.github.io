@@ -52,9 +52,11 @@ Validation shows how the environment behaves and what needs more investigation, 
 
 ## Outcome
 
-- Proof-of-concept and evaluation findings to inform the team's version decisions
-- SQL Server instances installed, configured, upgraded and patched across environments
-- Database changes investigated and validated with the teams that depended on them
+This work built my experience with database version changes, environment readiness and SQL Server administration. My part included:
+
+- Working on a SQL Server 2016 migration proof of concept and evaluating SQL Server 2019 for enterprise readiness
+- Supporting SQL Server installation, configuration, upgrades and patching
+- Supporting investigation and validation of database changes, and working with team members on environment requirements
 
 ## Stack
 
