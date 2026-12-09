@@ -62,5 +62,5 @@
     - { name: RAG / LLMs, fa: fas fa-robot }
     - { name: Pandas, icon: pandas/pandas-original }
     - { name: Scikit-learn, icon: scikitlearn/scikitlearn-original }
-    - { name: Tableau, icon: tableau/tableau-original }
-    - { name: Power BI, icon: powerbi/powerbi-original }
+    - { name: Tableau, fa: fas fa-chart-bar }
+    - { name: Power BI, fa: fas fa-chart-pie }

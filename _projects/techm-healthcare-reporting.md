@@ -15,7 +15,7 @@ diagrams:
       - [ { t: "Healthcare source systems", d: "operational data" }, { t: "SSIS data movement", d: "integration packages" }, { t: "SQL Server reporting data", d: "prepared with T-SQL" }, { t: "Reports & dashboards", d: "consistent definitions" }, { t: "Operational users", d: "review and feedback" } ]
 ---
 
-At Tech Mahindra I was a key contributor to **data integration and operational reporting for a multi-hospital healthcare client**. I prepared and moved the data behind the reports with SQL Server, T-SQL and SSIS, worked with report users on what each number should mean, and checked report output against the source data. The client's details are kept confidential.
+At Tech Mahindra I was a key contributor to **data integration and operational reporting for a multi-hospital healthcare client**. I prepared and retrieved reporting data with SQL Server and T-SQL, developed and supported SSIS packages for data movement, worked with users and team members to understand reporting needs and data definitions, and supported checks between source data and report outputs. The client's details are kept confidential.
 
 
 {% include figure.html src="/assets/img/projects/tech-mahindra/healthcare-concept.jpg" kind="ai" caption="Concept illustration of multi-hospital data flowing into reporting. The facilities, charts and flow are symbolic. They don't represent actual hospital counts, patient data or system architecture." %}
@@ -69,10 +69,12 @@ This was **professional work for a healthcare client** at Tech Mahindra. My [Hea
 
 ## Outcome
 
-- A more structured, repeatable path from source data to operational reports
-- Report numbers that could be traced back to, and checked against, the source data
-- Reporting definitions agreed with the people who used the reports
-- Data-process and database issues investigated with application, infrastructure and support teams
+The work supported a more structured approach to data movement, operational reporting and validation. In practice that meant:
+
+- Preparing and retrieving reporting data with SQL Server and T-SQL, and supporting the SSIS packages that moved it
+- Supporting checks between source data and report outputs, and investigating discrepancies
+- Working with users and team members to understand reporting needs and data definitions
+- Investigating data-process and database issues with application, infrastructure and support teams
 
 ## Stack
 

@@ -15,7 +15,7 @@ diagrams:
       - [ { t: "Primary database", d: "production changes" }, { t: "Transaction log backup", d: "on a schedule" }, { t: "Copy to secondary", d: "backup files" }, { t: "Restore log on secondary", d: "in sequence" }, { t: "Secondary database", d: "ready for recovery" } ]
 ---
 
-At Tech Mahindra I was a key contributor to **SQL Server availability, disaster recovery, replication and backups** across enterprise database environments: keeping databases available, watching that data-protection processes actually ran, and being ready to recover when something failed.
+At Tech Mahindra I was a key contributor to **SQL Server availability, disaster recovery, replication and backups** across enterprise database environments: supporting database availability, monitoring data-protection processes, and taking part in recovery readiness.
 
 
 {% include figure.html src="/assets/img/projects/tech-mahindra/hadr-concept.jpg" kind="ai" caption="Concept illustration of database resilience. The server environments and connections are symbolic." %}
@@ -53,9 +53,12 @@ The recovery questions that matter: did the backup, copy and restore steps compl
 
 ## Outcome
 
-- Log Shipping, Always On Availability Groups and replication in place and monitored
-- Backups (including Rubrik) and recovery steps validated, not just assumed to work
-- Database issues escalated and investigated with application, infrastructure and support teams, including high-severity cases
+The work supported database availability and recovery readiness. My part included:
+
+- Implementing and supporting Log Shipping, and configuring and supporting Always On Availability Groups
+- Supporting snapshot and transactional replication, including monitoring and troubleshooting
+- Working with backups and recovery processes, including Rubrik, and participating in recovery validation and DR activities
+- Investigating database issues with application, infrastructure and support teams, and supporting high-severity escalation when needed
 
 ## Stack
 

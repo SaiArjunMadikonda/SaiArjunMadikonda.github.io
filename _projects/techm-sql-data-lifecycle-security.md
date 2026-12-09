@@ -15,7 +15,7 @@ diagrams:
       - [ { t: "Source data", d: "operational tables" }, { t: "Data movement", d: "SSIS packages" }, { t: "Operational / reporting tables", d: "partitioned where needed" }, { t: "Retention & archival", d: "per requirements" }, { t: "Historical data access", d: "protected at rest" } ]
 ---
 
-At Tech Mahindra I was a key contributor to **SQL Server data management**: moving data with **SSIS**, keeping large tables manageable with **partitioning and archiving**, protecting data at rest with **Transparent Data Encryption**, and tracking changes for downstream processes with **Change Data Capture and Change Tracking**.
+At Tech Mahindra I was a key contributor to **SQL Server data management**: building and maintaining **SSIS** packages for data movement, working on **table partitioning and archiving**, implementing and supporting **Transparent Data Encryption**, and working with **Change Data Capture and Change Tracking**.
 
 
 {% include figure.html src="/assets/img/projects/tech-mahindra/lifecycle-concept.jpg" kind="ai" caption="Concept illustration of data management, archival and protection. It isn't a production architecture." %}
@@ -56,10 +56,12 @@ SSIS moves and prepares data between sources and destinations. My work included 
 
 ## Outcome
 
-- SSIS packages built and maintained for data movement and integration
-- Partitioning and archiving applied to growing tables, in line with retention requirements
-- TDE implemented and supported to protect database and log files at rest
-- CDC and Change Tracking set up so downstream processes could identify changed data
+The work supported ongoing database management across data movement, retention and protection. My part included:
+
+- Building and maintaining SSIS packages for data movement and integration
+- Working on table partitioning and archival activities
+- Implementing and supporting Transparent Data Encryption
+- Working with Change Data Capture and Change Tracking, and coordinating database changes with other teams
 
 ## Stack
 

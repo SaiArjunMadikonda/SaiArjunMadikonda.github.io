@@ -19,6 +19,17 @@
   url: https://www.ijcrt.org
   topics: [data science, visualization, network theory]
 
+# Matched to the publisher record: IRJET Vol. 8 Issue 12 (Dec 2021) lists this paper (IRJET-V8I12160, pp. 955-964)
+# under this author. A search of every IRJET 2021 issue (Vol. 8, Issues 1-12) found no other paper by this author,
+# including in Issue 9, so the earlier "Study on..." / Sep 2021 listing was treated as the same paper.
+- title: Analysis on Privacy Preservation for the Data Generated from Various Sources Using Secure Multi Party Computation Protocols
+  journal: International Research Journal of Engineering and Technology (IRJET)
+  issue: Volume 8, Issue 12, pp. 955–964 (Paper ID IRJET-V8I12160)
+  date: December 2021
+  pdf_url: https://www.irjet.net/archives/V8/i12/IRJET-V8I12160.pdf
+  url: https://www.irjet.net/volume8-issue12
+  topics: [privacy, secure multi-party computation]
+
 # Title, pages and date from the publisher's article record (article 8333; listed 2021-10-20) in
 # Vol. 12 No. 10 (2021), whose issue page shows 2021-10-26. Shown as October 2021.
 - title: Analysis on a High Level of Data Security Using a Novel Chaos-Based Cryptography Based on the Trustworthiness of Mobile Agents in Distributed Environment
@@ -30,12 +41,3 @@
   url: https://tojqi.net/index.php/journal/issue/view/52
   scopus: { label: "Scopus source 21101019739", url: "https://www.scopus.com/sourceid/21101019739" }
   topics: [cryptography, chaos theory, distributed systems]
-
-# Kept as originally listed. IRJET's Vol. 8 Issue 12 lists a similarly titled "Analysis on Privacy
-# Preservation..." paper under the same author; not merged or relinked until the original record is confirmed.
-- title: Study on Privacy Preservation for the Data Generated from Various Sources Using Secure Multi-Party Computation Protocols
-  journal: International Research Journal of Engineering and Technology (IRJET)
-  issue: Volume 8, Issue 9
-  date: Sep 1, 2021
-  url: https://www.irjet.net
-  topics: [privacy, secure multi-party computation]

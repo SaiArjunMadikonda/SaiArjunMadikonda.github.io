@@ -47,16 +47,18 @@ Index and statistics analysis is part of evaluating a query or workload. An inde
 
 ## Daily health-check automation
 
-Recurring checks help a team review its database environments the same way every day. I automated a **daily health-check report in VBScript** to give the team that consistent, repeatable review.
+Recurring checks help a team review its database environments the same way every day. I automated **daily health-check reporting using VBScript** to support that kind of routine review.
 
 {% include figure.html src="/assets/img/projects/tech-mahindra/performance-example-chart.jpg" kind="illustrative" caption="Fictional example values: how a before-and-after comparison could be presented. 120 and 75 seconds are not measured Tech Mahindra results; real results need comparable workloads, data, conditions and repeated runs." %}
 
 ## Outcome
 
-- Slow queries investigated from evidence: monitoring data, execution plans and index analysis
-- Index, statistics, DBCC, capacity and storage checks kept up as routine maintenance
-- A daily, automated health-check report in place of manual checks
-- Application-facing database issues worked through with the affected teams
+The work supported a more consistent approach to SQL Server monitoring. My part included:
+
+- Investigating slow-running queries using monitoring data, execution plans and index analysis
+- Supporting index and statistics maintenance, DBCC, capacity checks and storage monitoring
+- Automating daily health-check reporting using VBScript
+- Working with other teams when database issues affected applications
 
 ## Stack
 
