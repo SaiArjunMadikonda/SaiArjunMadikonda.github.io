@@ -6,6 +6,8 @@ tags: [sql server, t-sql, ssis, reporting, data validation]
 summary: "Key contributor to data integration and operational reporting for a multi-hospital healthcare client: SQL Server and T-SQL data preparation, SSIS data movement, and validation of reports against source data."
 role: "Data Analyst / Database Administrator (key contributor)"
 org: "Tech Mahindra"
+year_label: "Tech Mahindra tenure: 2020–2022 (individual workstream dates not specified)"
+year_short: "2020–22"
 diagrams:
   flow:
     caption: "Conceptual reporting flow. The exact source systems, transformations, tools and connections aren't confirmed."
@@ -13,9 +15,8 @@ diagrams:
       - [ { t: "Healthcare source systems", d: "operational data" }, { t: "SSIS data movement", d: "integration packages" }, { t: "SQL Server reporting data", d: "prepared with T-SQL" }, { t: "Reports & dashboards", d: "consistent definitions" }, { t: "Operational users", d: "review and feedback" } ]
 ---
 
-I played a key role in **data integration and operational reporting for a multi-hospital healthcare client**. The work combined SQL Server database support with data preparation and reporting, helping users reach operational information through consistent reporting processes.
+At Tech Mahindra I was a key contributor to **data integration and operational reporting for a multi-hospital healthcare client**. I prepared and moved the data behind the reports with SQL Server, T-SQL and SSIS, worked with report users on what each number should mean, and checked report output against the source data. The client's details are kept confidential.
 
-*Tech Mahindra, Hyderabad · June 2020 – July 2022. Client names, exact workstream dates and measured results are intentionally left out.*
 
 {% include figure.html src="/assets/img/projects/tech-mahindra/healthcare-concept.jpg" kind="ai" caption="Concept illustration of multi-hospital data flowing into reporting. The facilities, charts and flow are symbolic. They don't represent actual hospital counts, patient data or system architecture." %}
 
@@ -40,7 +41,7 @@ Healthcare operations depend on information from many systems and activities. Wh
 
 I worked with SQL Server data used for reporting and supported the SQL processes needed to retrieve and organize it. SSIS packages handled data movement and integration; I developed and maintained packages and investigated issues affecting those processes.
 
-**How I'd explain a package:** what the source is, what movement or transformation it performs, where the reporting data lands, how a failed or incomplete run is detected, and how the result is validated.
+**What makes a package dependable:** a clear source, a defined transformation, a known destination for the reporting data, a way to spot a failed or incomplete run, and a check that the result is right.
 
 ## Validation and reconciliation
 
@@ -68,7 +69,10 @@ This was **professional work for a healthcare client** at Tech Mahindra. My [Hea
 
 ## Outcome
 
-The work supported a more structured approach to data movement, operational reporting and validation, across database development, SSIS, reporting and operational support.
+- A more structured, repeatable path from source data to operational reports
+- Report numbers that could be traced back to, and checked against, the source data
+- Reporting definitions agreed with the people who used the reports
+- Data-process and database issues investigated with application, infrastructure and support teams
 
 ## Stack
 

@@ -6,6 +6,8 @@ tags: [sql server 2016, sql server 2019, migration, upgrades, administration]
 summary: "Key contributor to SQL Server migration and upgrade readiness: a SQL Server 2016 migration proof of concept, a SQL Server 2019 enterprise-readiness evaluation, and installation, upgrades and patching across environments."
 role: "Data Analyst / Database Administrator (key contributor)"
 org: "Tech Mahindra"
+year_label: "Tech Mahindra tenure: 2020–2022 (individual workstream dates not specified)"
+year_short: "2020–22"
 diagrams:
   flow:
     caption: "Conceptual migration-readiness workflow. It doesn't imply that a production cutover took place."
@@ -13,9 +15,8 @@ diagrams:
       - [ { t: "Understand current setup", d: "databases, dependencies" }, { t: "Assess target", d: "version and requirements" }, { t: "Proof of concept", d: "controlled setting" }, { t: "Investigate & validate", d: "behaviour and issues" }, { t: "Readiness & next steps", d: "findings for a decision" } ]
 ---
 
-I played a key role in **SQL Server migration and upgrade readiness**. That included work on a **SQL Server 2016 migration proof of concept** and an **evaluation of SQL Server 2019 for enterprise readiness**, plus SQL Server installation, configuration, upgrades and patching across environments.
+At Tech Mahindra I was a key contributor to **SQL Server migration and upgrade readiness**. My work included a **SQL Server 2016 migration proof of concept** and a **SQL Server 2019 enterprise-readiness evaluation**, alongside SQL Server installation, configuration, upgrades and patching across environments.
 
-*Tech Mahindra, Hyderabad · June 2020 – July 2022. Client names, exact workstream dates and measured results are intentionally left out.*
 
 {% include figure.html src="/assets/img/projects/tech-mahindra/migration-concept.jpg" kind="ai" caption="Concept illustration of migration planning and validation. The cloud shape is decorative and doesn't indicate actual cloud infrastructure." %}
 
@@ -41,17 +42,19 @@ A migration assessment starts with the current SQL Server environment: its datab
 
 ## Proof of concept and evaluation
 
-A proof of concept gives a controlled setting to try an approach, investigate issues and document findings. The **SQL Server 2016 proof of concept** and the **SQL Server 2019 readiness evaluation** were separate pieces of work.
+A proof of concept gives a controlled setting to try an approach, investigate issues and document findings. My work included a SQL Server 2016 migration proof of concept and a SQL Server 2019 enterprise-readiness evaluation.
 
 ## Validation and next steps
 
-Validation shows how the environment behaves and what needs more investigation. Findings feed a later decision. A proof of concept isn't a completed production migration, and I don't present it as one.
+Validation shows how the environment behaves and what needs more investigation, and the findings inform the decision that follows. A proof of concept is groundwork for that decision, not a completed production migration.
 
 {% include figure.html src="/assets/img/projects/tech-mahindra/migration-readiness-checklist.jpg" kind="illustrative" caption="Conceptual checklist of the questions a migration evaluation may consider: environment, compatibility, recovery, application validation and operational readiness. These are not test results or a claim that each check was completed." %}
 
 ## Outcome
 
-This work built my experience with database version changes, environment readiness, SQL Server administration and cross-team coordination.
+- Proof-of-concept and evaluation findings to inform the team's version decisions
+- SQL Server instances installed, configured, upgraded and patched across environments
+- Database changes investigated and validated with the teams that depended on them
 
 ## Stack
 

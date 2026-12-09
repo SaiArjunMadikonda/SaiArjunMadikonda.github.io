@@ -6,6 +6,8 @@ tags: [sql server, ssis, partitioning, tde, cdc]
 summary: "Key contributor to SQL Server data management: SSIS data movement, table partitioning and archiving, Transparent Data Encryption, and Change Data Capture and Change Tracking."
 role: "Data Analyst / Database Administrator (key contributor)"
 org: "Tech Mahindra"
+year_label: "Tech Mahindra tenure: 2020–2022 (individual workstream dates not specified)"
+year_short: "2020–22"
 diagrams:
   flow:
     caption: "Conceptual data lifecycle. It doesn't imply that every listed technology was connected in one production workflow."
@@ -13,9 +15,8 @@ diagrams:
       - [ { t: "Source data", d: "operational tables" }, { t: "Data movement", d: "SSIS packages" }, { t: "Operational / reporting tables", d: "partitioned where needed" }, { t: "Retention & archival", d: "per requirements" }, { t: "Historical data access", d: "protected at rest" } ]
 ---
 
-I played a key role in **SQL Server data management**: data movement, table partitioning, archiving and database protection. The work also included **SSIS packages, Transparent Data Encryption, Change Data Capture and Change Tracking**.
+At Tech Mahindra I was a key contributor to **SQL Server data management**: moving data with **SSIS**, keeping large tables manageable with **partitioning and archiving**, protecting data at rest with **Transparent Data Encryption**, and tracking changes for downstream processes with **Change Data Capture and Change Tracking**.
 
-*Tech Mahindra, Hyderabad · June 2020 – July 2022. Client names, exact workstream dates and measured results are intentionally left out.*
 
 {% include figure.html src="/assets/img/projects/tech-mahindra/lifecycle-concept.jpg" kind="ai" caption="Concept illustration of data management, archival and protection. It isn't a production architecture." %}
 
@@ -55,7 +56,10 @@ SSIS moves and prepares data between sources and destinations. My work included 
 
 ## Outcome
 
-The work supported ongoing database management and gave me experience across data movement, retention, protection and SQL Server operations.
+- SSIS packages built and maintained for data movement and integration
+- Partitioning and archiving applied to growing tables, in line with retention requirements
+- TDE implemented and supported to protect database and log files at rest
+- CDC and Change Tracking set up so downstream processes could identify changed data
 
 ## Stack
 

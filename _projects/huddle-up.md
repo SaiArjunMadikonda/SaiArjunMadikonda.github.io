@@ -18,7 +18,7 @@ A platform that helps people turn a shared interest into a real-world meetup wit
 A pure TypeScript module with Vitest tests. It forms interest-based groups under **hard rules**, and reports anyone it can't place. **Before publishing, the app rechecks group assignments against current registrations, group-size rules and block relationships.** The engine's rules:
 - Only registered attendees are placed, and nobody is placed twice (also enforced by a database unique constraint)
 - Every group stays within the event's min–max size, using the fewest, most even groups (14 people at 4–6 → 5, 5, 4)
-- People who blocked each other are never grouped together
+- People who blocked each other aren't placed in the same group when a preview is generated. The matching process checks block relationships and registrations again before groups are published
 - Anyone left unassigned is shown with the reason
 
 ## Platform

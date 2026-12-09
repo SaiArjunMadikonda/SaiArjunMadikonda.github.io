@@ -6,6 +6,8 @@ tags: [sql server, log shipping, always on, replication, rubrik]
 summary: "Key contributor to SQL Server availability and recovery: Log Shipping, Always On Availability Groups, snapshot and transactional replication, and backups with Rubrik, including recovery validation and DR activities."
 role: "Data Analyst / Database Administrator (key contributor)"
 org: "Tech Mahindra"
+year_label: "Tech Mahindra tenure: 2020–2022 (individual workstream dates not specified)"
+year_short: "2020–22"
 diagrams:
   flow:
     caption: "Conceptual Log Shipping flow. It doesn't show the client's actual servers, configuration or recovery steps."
@@ -13,9 +15,8 @@ diagrams:
       - [ { t: "Primary database", d: "production changes" }, { t: "Transaction log backup", d: "on a schedule" }, { t: "Copy to secondary", d: "backup files" }, { t: "Restore log on secondary", d: "in sequence" }, { t: "Secondary database", d: "ready for recovery" } ]
 ---
 
-I played a key role in supporting **SQL Server availability, disaster recovery, replication and backups** for enterprise database environments. The work focused on keeping databases available, monitoring data-protection processes, and being ready to recover.
+At Tech Mahindra I was a key contributor to **SQL Server availability, disaster recovery, replication and backups** across enterprise database environments: keeping databases available, watching that data-protection processes actually ran, and being ready to recover when something failed.
 
-*Tech Mahindra, Hyderabad · June 2020 – July 2022. Client names, exact workstream dates and measured results are intentionally left out.*
 
 {% include figure.html src="/assets/img/projects/tech-mahindra/hadr-concept.jpg" kind="ai" caption="Concept illustration of database resilience. The server environments and connections are symbolic." %}
 
@@ -52,7 +53,9 @@ The recovery questions that matter: did the backup, copy and restore steps compl
 
 ## Outcome
 
-The work supported database availability and recovery readiness, and strengthened my experience investigating issues across SQL Server environments.
+- Log Shipping, Always On Availability Groups and replication in place and monitored
+- Backups (including Rubrik) and recovery steps validated, not just assumed to work
+- Database issues escalated and investigated with application, infrastructure and support teams, including high-severity cases
 
 ## Stack
 
