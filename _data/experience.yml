@@ -119,8 +119,7 @@
       icon: fas fa-sync-alt
       link: /projects/techm-sql-migration-readiness
       points:
-        - "Worked on a **SQL Server 2016 migration proof of concept**."
-        - "Evaluated **SQL Server 2019** for enterprise readiness (a separate piece of work)."
+        - "My work included a **SQL Server 2016 migration proof of concept** and a **SQL Server 2019 enterprise-readiness evaluation**."
         - "Supported SQL Server installation, configuration, upgrades and patching across environments."
     - title: Performance monitoring & health checks
       icon: fas fa-tachometer-alt

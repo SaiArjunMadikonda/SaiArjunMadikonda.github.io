@@ -48,7 +48,7 @@ layout: default
         <dl class="facts">
           {%- if page.role %}<div><dt><i class="fas fa-user" aria-hidden="true"></i> My role</dt><dd>{{ page.role }}</dd></div>{% endif %}
           {%- if page.org %}<div><dt><i class="fas fa-building" aria-hidden="true"></i> Context</dt><dd>{{ page.org }}</dd></div>{% endif %}
-          <div><dt><i class="far fa-calendar" aria-hidden="true"></i> Year</dt><dd>{{ page.date | date: "%Y" }}</dd></div>
+          {%- if page.year_label %}<div><dt><i class="far fa-calendar" aria-hidden="true"></i> Timeframe</dt><dd>{{ page.year_label }}</dd></div>{% else %}<div><dt><i class="far fa-calendar" aria-hidden="true"></i> Year</dt><dd>{{ page.date | date: "%Y" }}</dd></div>{% endif %}
           <div><dt><i class="{{ cat.icon }}" aria-hidden="true"></i> Type</dt><dd>{{ cat.label }}</dd></div>
         </dl>
         {%- if page.tags.size > 0 %}

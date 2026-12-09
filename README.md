@@ -43,7 +43,9 @@ Images use `{% include figure.html src="…" kind="…" caption="…" %}`. `kind
 
 ### What appears on the home page
 
-The home page doesn't use a `featured` flag. It shows the **six newest `professional` projects**, followed by the **four newest `personal` (open-source) projects**, both ordered by `date`. To change what appears there, change the projects' `category` or `date`.
+The home page doesn't use a `featured` flag. It shows the **five newest BNY professional projects plus the newest Tech Mahindra one** (by `org`), followed by the **four newest `personal` (open-source) projects**, all ordered by `date`. To change what appears there, change the projects' `category`, `org` or `date`.
+
+Projects can also set `year_label` (sidebar) and `year_short` (card) to show a timeframe instead of a single year. The Tech Mahindra pages use this, because only the overall tenure is confirmed.
 
 ## Run locally
 

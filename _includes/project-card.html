@@ -4,7 +4,7 @@
 <a class="card project-card reveal" href="{{ p.url | relative_url }}" data-category="{{ p.category }}">
   <div class="card-top">
     <span class="card-kicker"><i class="{{ cat.icon | default: 'fas fa-folder' }}" aria-hidden="true"></i> {{ p.org | default: cat.label | default: "Project" }}</span>
-    <span class="card-year">{{ p.date | date: "%Y" }}</span>
+    <span class="card-year"{% if p.year_label %} title="{{ p.year_label }}"{% endif %}>{% if p.year_short %}{{ p.year_short }}{% else %}{{ p.date | date: "%Y" }}{% endif %}</span>
   </div>
   <h3>{{ p.title }}</h3>
   <p>{{ desc }}</p>

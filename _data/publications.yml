@@ -1,6 +1,7 @@
 # Publications page content, newest first.
 # url = journal homepage. article_url / pdf_url = verified direct records only (author and details matched).
 # scopus = the journal's Scopus source record; it does not by itself confirm coverage for the publication year.
+# date = only as precise as a publisher record confirms (month/year where the exact day isn't confirmed).
 - title: Analysis on Applications of Artificial Intelligence Based on Machine Learning in Agriculture for the Optimization of Irrigation
   journal: Design Engineering (Toronto)
   issue: Volume 2021, Issue 9
@@ -12,23 +13,29 @@
 - title: Analysis on Visualization of Data Science Integrated to Different Research with Networks Theory
   journal: International Journal of Creative Research Thoughts (IJCRT)
   issue: Volume 9, Issue 12, pp. a182–a191 (Paper ID IJCRT2112018)
-  date: Dec 2, 2021
+  date: December 2021
   article_url: https://www.ijcrt.org/viewpaperforall.php?paper=IJCRT2112018
   pdf_url: https://ijcrt.org/papers/IJCRT2112018.pdf
   url: https://www.ijcrt.org
   topics: [data science, visualization, network theory]
 
+# Title, pages and date from the publisher's article record (article 8333; listed 2021-10-20) in
+# Vol. 12 No. 10 (2021), whose issue page shows 2021-10-26. Shown as October 2021.
+- title: Analysis on a High Level of Data Security Using a Novel Chaos-Based Cryptography Based on the Trustworthiness of Mobile Agents in Distributed Environment
+  journal: Turkish Online Journal of Qualitative Inquiry (TOJQI)
+  issue: Volume 12, Issue 10, pp. 3704–3712
+  date: October 2021
+  article_url: https://tojqi.net/index.php/journal/article/view/8333
+  pdf_url: https://tojqi.net/index.php/journal/article/view/8333/5923
+  url: https://tojqi.net/index.php/journal/issue/view/52
+  scopus: { label: "Scopus source 21101019739", url: "https://www.scopus.com/sourceid/21101019739" }
+  topics: [cryptography, chaos theory, distributed systems]
+
+# Kept as originally listed. IRJET's Vol. 8 Issue 12 lists a similarly titled "Analysis on Privacy
+# Preservation..." paper under the same author; not merged or relinked until the original record is confirmed.
 - title: Study on Privacy Preservation for the Data Generated from Various Sources Using Secure Multi-Party Computation Protocols
   journal: International Research Journal of Engineering and Technology (IRJET)
   issue: Volume 8, Issue 9
   date: Sep 1, 2021
   url: https://www.irjet.net
   topics: [privacy, secure multi-party computation]
-
-- title: Analysis on a High Level of Data Security Using a Novel Chaos-Based Cryptography Based on the Trustworthiness of Mobile Agents in a Distributed Environment
-  journal: Turkish Online Journal of Qualitative Inquiry (TOJQI)
-  issue: Volume 12, Issue 10
-  date: Jan 7, 2021
-  url: https://tojqi.net/index.php/journal/index
-  scopus: { label: "Scopus source 21101019739", url: "https://www.scopus.com/sourceid/21101019739" }
-  topics: [cryptography, chaos theory, distributed systems]

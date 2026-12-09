@@ -112,14 +112,19 @@ permalink: /
       <div>
         <p class="eyebrow">Selected work</p>
         <h2>Featured case studies</h2>
-        <p>Platform, data and AI work from the SRE team at BNY, with internal names left out.</p>
+        <p>Platform, data and AI work from the SRE team at BNY, plus healthcare data work from Tech Mahindra. Client and internal names are left out.</p>
       </div>
       <a class="link-arrow" href="{{ '/projects/' | relative_url }}">All projects <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
     </div>
     {%- assign pro = site.projects | where: "category", "professional" | sort: "date" | reverse -%}
+    {%- assign pro_bny = pro | where: "org", "BNY" -%}
+    {%- assign pro_tm = pro | where: "org", "Tech Mahindra" -%}
     {%- assign oss = site.projects | where: "category", "personal" | sort: "date" | reverse -%}
     <div class="grid-3">
-      {%- for p in pro limit: 6 %}
+      {%- for p in pro_bny limit: 5 %}
+        {% include project-card.html project=p %}
+      {%- endfor %}
+      {%- for p in pro_tm limit: 1 %}
         {% include project-card.html project=p %}
       {%- endfor %}
     </div>

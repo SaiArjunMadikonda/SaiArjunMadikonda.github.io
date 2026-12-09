@@ -6,6 +6,8 @@ tags: [sql server, performance tuning, monitoring, sql sentry, vbscript]
 summary: "Key contributor to SQL Server performance monitoring and health checks: slow-query investigation, execution plans and index analysis, maintenance, SQL Sentry, DPA and SolarWinds, and a VBScript daily health-check report."
 role: "Data Analyst / Database Administrator (key contributor)"
 org: "Tech Mahindra"
+year_label: "Tech Mahindra tenure: 2020–2022 (individual workstream dates not specified)"
+year_short: "2020–22"
 diagrams:
   flow:
     caption: "Conceptual performance investigation. Individual incidents can follow different steps."
@@ -13,9 +15,8 @@ diagrams:
       - [ { t: "Identify symptom", d: "what is slow, and when" }, { t: "Review monitoring", d: "SQL Sentry, DPA, SolarWinds" }, { t: "Analyze query & plan", d: "SSMS, execution plans" }, { t: "Investigate indexes & resources", d: "missing, unused, duplicate" }, { t: "Validate & monitor", d: "confirm the change" } ]
 ---
 
-I played a key role in **SQL Server performance monitoring, database health checks and the investigation of operational issues**. That covered slow-running queries, execution plans and indexes, monitoring and recurring maintenance. I also worked on a **VBScript-based daily health-check report**.
+At Tech Mahindra I was a key contributor to **SQL Server performance monitoring, database health checks and operational troubleshooting**: slow-running queries, execution plans and indexes, monitoring and recurring maintenance. I also automated a **daily health-check report in VBScript**.
 
-*Tech Mahindra, Hyderabad · June 2020 – July 2022. Client names, exact workstream dates and measured results are intentionally left out.*
 
 {% include figure.html src="/assets/img/projects/tech-mahindra/performance-concept.jpg" kind="ai" caption="Concept illustration of database monitoring. The charts don't show actual performance data or monitoring output." %}
 
@@ -46,13 +47,16 @@ Index and statistics analysis is part of evaluating a query or workload. An inde
 
 ## Daily health-check automation
 
-Recurring checks help teams review database environments consistently. I worked on a **VBScript daily health report** to support that. The specific checks in the original report aren't listed here, and I don't claim time savings from it.
+Recurring checks help a team review its database environments the same way every day. I automated a **daily health-check report in VBScript** to give the team that consistent, repeatable review.
 
 {% include figure.html src="/assets/img/projects/tech-mahindra/performance-example-chart.jpg" kind="illustrative" caption="Fictional example values: how a before-and-after comparison could be presented. 120 and 75 seconds are not measured Tech Mahindra results; real results need comparable workloads, data, conditions and repeated runs." %}
 
 ## Outcome
 
-The work supported a more consistent approach to SQL Server monitoring, and strengthened my experience with query investigation, database maintenance and operational troubleshooting.
+- Slow queries investigated from evidence: monitoring data, execution plans and index analysis
+- Index, statistics, DBCC, capacity and storage checks kept up as routine maintenance
+- A daily, automated health-check report in place of manual checks
+- Application-facing database issues worked through with the affected teams
 
 ## Stack
 
