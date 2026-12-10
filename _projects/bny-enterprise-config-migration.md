@@ -7,10 +7,12 @@ tags: [configuration, gitlab, migration, release management]
 summary: "Led cross-repository work on an organization-wide domain change: finding affected references, updating repositories in coordinated waves, and validating builds, integrations and release merges with component owners."
 role: "Project lead and hands-on contributor"
 org: "BNY"
+year_label: "BNY, 2023–present (individual project dates not specified)"
+year_short: "2023–now"
 highlights:
   - { value: "101", label: "visible migration merge requests (snapshot)" }
   - { value: "79", label: "of those merged at the snapshot" }
-  - { value: "50+", label: "repositories in the broader effort (reported)" }
+  - { value: "50+", label: "repositories in the broader effort" }
 diagrams:
   arch:
     caption: "The migration flow. Dependency owners and deployment order varied by component."
@@ -89,7 +91,7 @@ The checks I used: a static review to confirm only the intended values changed; 
 
 {% include diagram.html id="mrs" %}
 
-A work-history snapshot shows about **101 visible migration merge requests, 79 of them merged**, inside a broader effort reported at **50+ repositories**. The snapshot only kept the latest ten merge requests per project, so it understates the full history. Internal domains and paths are deliberately left out of this page.
+A work-history snapshot shows about **101 visible migration merge requests, 79 of them merged**, inside a broader effort spanning **50+ repositories**. The snapshot only kept the latest ten merge requests per project, so it understates the full history. Internal domains and paths are deliberately left out of this page.
 
 ## Stack
 

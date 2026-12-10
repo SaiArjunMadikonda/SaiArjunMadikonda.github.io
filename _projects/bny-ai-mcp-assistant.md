@@ -7,6 +7,8 @@ tags: [ai, mcp, python, gitlab, llm evaluation]
 summary: "Led integration and validation on a team initiative connecting an AI coding assistant to GitLab, Jira and Splunk through a shared Python MCP service, checking its answers against the source evidence."
 role: "Project lead: integration and validation"
 org: "BNY"
+year_label: "BNY, 2023–present (individual project dates not specified)"
+year_short: "2023–now"
 diagrams:
   arch:
     caption: "Conceptual tool flow. The exact services, hosting and enabled tools varied by integration."

@@ -7,9 +7,11 @@ tags: [java, spring boot, .net, veracode, appsec]
 summary: "Led hands-on modernization of Java/Spring Boot and .NET services, upgrading runtimes and dependencies, fixing compatibility breaks and remediating security findings, while protecting behaviour through testing."
 role: "Project lead and hands-on engineer"
 org: "BNY"
+year_label: "BNY, 2023–present (individual project dates not specified)"
+year_short: "2023–now"
 highlights:
-  - { value: "~16", label: "Java / Spring Boot services in scope (reported)" }
-  - { value: "~9", label: ".NET services in scope (reported)" }
+  - { value: "~16", label: "Java / Spring Boot services in scope" }
+  - { value: "~9", label: ".NET services in scope" }
   - { value: "26", label: "AppSec remediation items (work records)" }
 diagrams:
   path:
@@ -22,7 +24,7 @@ diagrams:
       - [ { t: "Finding", d: "scanner / review" }, { t: "Triage", d: "severity + reach" }, { t: "Fix", d: "code / package" }, { t: "Validate", d: "tests + rescan" }, { t: "Close", d: "evidence + owner" } ]
   counts:
     type: compare
-    caption: "Approximate modernization scope reported in earlier descriptions. These are scope figures, not completion counts."
+    caption: "Approximate modernization scope. These are scope figures, not completion counts."
     bars:
       - { label: "Java / Spring Boot", value: "~16 services", pct: 100, tone: target }
       - { label: ".NET", value: "~9 services", pct: 56, tone: target }

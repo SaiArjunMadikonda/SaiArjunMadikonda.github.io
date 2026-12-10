@@ -7,6 +7,8 @@ tags: [pyspark, snowflake, aws s3, sql, data quality]
 summary: "Led batch ETL for an ETF and fund-processing platform: SQL, Python and PySpark ingestion and transformation, S3-to-Snowflake loading with COPY INTO, incremental MERGE, data-quality checks, reconciliation and dimensional modeling."
 role: "Project lead and hands-on data engineer"
 org: "BNY"
+year_label: "BNY, 2023–present (individual project dates not specified)"
+year_short: "2023–now"
 highlights:
   - { value: "2", label: "related workflows: source → staging, and S3 → Snowflake" }
   - { value: "PySpark", label: "DataFrame filtering, joins, standardizing, aggregation" }

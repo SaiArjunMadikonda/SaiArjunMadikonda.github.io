@@ -7,6 +7,8 @@ tags: [ai, rag, python, sql server, control-m]
 summary: "Led work on a team knowledge service that links Git and Jira records in SQL Server, refreshes them on a schedule, and feeds relevant records to a company-managed language model as context."
 role: "Project lead: Python and data workflow"
 org: "BNY"
+year_label: "BNY, 2023–present (individual project dates not specified)"
+year_short: "2023–now"
 diagrams:
   arch:
     caption: "Architecture and information flow. The scheduled refresh updates the store; retrieval reads it at question time."

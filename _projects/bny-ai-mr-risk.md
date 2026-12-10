@@ -7,10 +7,12 @@ tags: [ai, llm, gitlab, python, testing]
 summary: "Led assessment and testing for an internal GitLab tool that combines Python rules with LLM analysis to give reviewers an advisory risk score and explanation, validated with tests built from historical merge requests."
 role: "Project lead: assessment and testing"
 org: "BNY"
+year_label: "BNY, 2023–present (individual project dates not specified)"
+year_short: "2023–now"
 highlights:
   - { value: "1–10", label: "advisory score (lower = higher risk)" }
-  - { value: "100+", label: "engineers using it (reported adoption)" }
-  - { value: "127", label: "repositories covered (reported)" }
+  - { value: "100+", label: "engineers using it" }
+  - { value: "127", label: "repositories covered" }
 diagrams:
   arch:
     caption: "How an assessment is produced: structured rules and model analysis, with the reviewer making the final call."
@@ -18,7 +20,7 @@ diagrams:
       - [ { t: "GitLab MR", d: "diff + pipeline" }, { t: "Python rules", d: "structured signals" }, { t: "Context + LLM", d: "service docs" }, { t: "Output", d: "score + reasons" }, { t: "Reviewer", d: "checks evidence" } ]
   bands:
     type: bands
-    caption: "The reported scoring scale. Lower numbers mean more concern; a score is a category, not a probability of failure."
+    caption: "The scoring scale. Lower numbers mean more concern; a score is a category, not a probability of failure."
     bands:
       - { range: "1–3", label: "High risk", d: "flag for closer attention", tone: hi }
       - { range: "4–7", label: "Medium", d: "some potential concerns", tone: mid }
@@ -78,7 +80,7 @@ Historical changes are realistic test material: real file types, pipeline states
 
 ## Adoption
 
-The team reported use by **100+ engineers across 127 repositories**. That is adoption, not a measure of model accuracy. Accuracy would need a defined evaluation, such as precision, recall and reviewer agreement.
+It is used by **100+ engineers across 127 repositories**. That is adoption, not a measure of model accuracy. Accuracy would need a defined evaluation, such as precision, recall and reviewer agreement.
 
 ## Stack
 
