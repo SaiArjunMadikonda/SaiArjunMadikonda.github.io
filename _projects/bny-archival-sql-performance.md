@@ -7,11 +7,13 @@ tags: [sql server, archival, performance tuning, deadlocks, control-m]
 summary: "Led SQL Server archival and performance work: retention configuration, a schema-comparison utility, a parallel archive design across 11 databases, and stored-procedure, blocking and deadlock investigation."
 role: "Project lead and database engineer"
 org: "BNY"
+year_label: "BNY, 2023–present (individual project dates not specified)"
+year_short: "2023–now"
 highlights:
   - { value: "11", label: "databases in the parallel archival design" }
-  - { value: "~8h → ~1h", label: "serial baseline vs parallel design target (target, not measured)" }
-  - { value: "30+", label: "stored procedures tuned (reported)" }
-  - { value: "25+", label: "blocking / deadlock cases investigated (reported)" }
+  - { value: "~8h → ~1h", label: "serial run vs parallel design target (not yet measured)" }
+  - { value: "30+", label: "stored procedures tuned" }
+  - { value: "25+", label: "blocking / deadlock cases investigated" }
 diagrams:
   arch:
     caption: "Conceptual archival architecture. Selection, verification and deletion mechanisms vary by application."
@@ -31,7 +33,7 @@ diagrams:
     note: "Parallelism is bounded by I/O, CPU, locking, live workload and any ordering dependencies."
   runtime:
     type: compare
-    caption: "Archive window: the reported serial baseline vs the design target. The one-hour figure is a target, not a measured post-change result."
+    caption: "Archive window: the serial baseline vs the design target. The one-hour figure is a target, not a measured post-change result."
     bars:
       - { label: "Serial baseline", value: "~8 h", pct: 100, tone: base }
       - { label: "Parallel design target", value: "~1 h target", pct: 12.5, tone: target }

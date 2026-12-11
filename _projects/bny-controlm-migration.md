@@ -4,11 +4,13 @@ date: 2026-10-01
 featured: true
 category: professional
 tags: [control-m, esp, powershell, batch scheduling, sre]
-summary: "Led migration work moving scheduled financial and database workloads from ESP to Control-M, as part of a reported 600+ job program, while hardening scripts and validating dependencies and reruns."
+summary: "Led migration work moving scheduled financial and database workloads from ESP to Control-M, as part of a 600+ job program, while hardening scripts and validating dependencies and reruns."
 role: "Project lead and hands-on contributor"
 org: "BNY"
+year_label: "BNY, 2023–present (individual project dates not specified)"
+year_short: "2023–now"
 highlights:
-  - { value: "600+", label: "jobs in the reported migration program" }
+  - { value: "600+", label: "jobs in the migration program" }
   - { value: "ESP → Control-M", label: "legacy scheduling to a consistent platform" }
   - { value: "15", label: "maintenance scripts in recorded credential hardening" }
 diagrams:

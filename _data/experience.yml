@@ -17,8 +17,8 @@
     database and data engineering, recovery, modernization and AI-assisted engineering tools.
   metrics:
     - { value: "9 pods", label: "release owner and primary UAT contact" }
-    - { value: "12 + 5+", label: "monthly releases and hotfixes coordinated (reported period)" }
-    - { value: "600+", label: "jobs in the Control-M migration program (reported)" }
+    - { value: "12 + 5+", label: "monthly releases and hotfixes coordinated" }
+    - { value: "600+", label: "jobs in the Control-M migration program" }
     - { value: "10", label: "detailed case studies on this site" }
   areas:
     - title: Release management, CI/CD & UAT
@@ -32,7 +32,7 @@
       icon: fas fa-calendar-check
       link: /projects/bny-controlm-migration
       points:
-        - "Led migration work moving scheduled financial and database workloads from **ESP to Control-M** in a reported **600+ job** program."
+        - "Led migration work moving scheduled financial and database workloads from **ESP to Control-M** in a **600+ job** program."
         - "Reviewed schedules, dependencies, agents and scripts; fixed jobs hanging on interactive `PAUSE` prompts."
         - "Validated reruns and recovery to reduce duplicate-processing risk; recorded credential hardening for **15 scripts**."
     - title: SQL Server archival & performance
@@ -40,8 +40,8 @@
       link: /projects/bny-archival-sql-performance
       points:
         - "Archival and retention workflows with exception handling, alerts and a source-to-archive **schema-comparison utility**."
-        - "Parallel Control-M archive design across **11 databases**, targeting **~8h → ~1h** (design target)."
-        - "Investigated stored procedures, blocking and deadlocks (reported **30+ procedures, 25+ cases**)."
+        - "Parallel Control-M archive design across **11 databases**, designed to cut an ~8h serial run to a ~1h target."
+        - "Tuned **30+ stored procedures** and investigated **25+ blocking and deadlock cases**."
     - title: Data engineering, ETL & Snowflake
       icon: fas fa-stream
       link: /projects/bny-data-engineering-snowflake
@@ -60,7 +60,7 @@
       icon: fas fa-shield-alt
       link: /projects/bny-modernization-appsec
       points:
-        - "Service-specific **Java (17 → 21, 21 → 25)**, Spring Boot and **.NET 8 → 10** upgrades across a reported ~16 Java and ~9 .NET services."
+        - "Service-specific **Java (17 → 21, 21 → 25)**, Spring Boot and **.NET 8 → 10** upgrades across roughly 16 Java and 9 .NET services."
         - "Fixed compiler, dependency, runner and runtime breaks; validated through pipelines, APIs and UAT."
         - "**26 AppSec items**: Veracode SAST/SCA, log sanitization, CORS and Sonar quality gates."
     - title: Enterprise configuration migration
@@ -76,7 +76,7 @@
       points:
         - "**MCP assistant:** led integration and validation connecting an AI assistant to GitLab, Jira and Splunk, checking answers against job logs."
         - "**Git + Jira RAG:** led the Python, pyodbc and SQL Server data workflow with scheduled Control-M refresh."
-        - "**MR risk assessment:** led assessment and Python tests on historical MRs (reported use: **100+ engineers, 127 repos**)."
+        - "**MR risk assessment:** led assessment and Python tests on historical MRs; used by **100+ engineers across 127 repos**."
     - title: Production support
       icon: fas fa-life-ring
       points:

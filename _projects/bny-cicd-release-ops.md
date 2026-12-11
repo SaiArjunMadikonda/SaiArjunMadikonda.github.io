@@ -7,9 +7,11 @@ tags: [gitlab ci/cd, release management, uat, liquibase, sre]
 summary: "Release owner and primary UAT contact for nine engineering pods on an ETF and fund-processing platform, also working hands-on with GitLab pipelines, Liquibase deployments and production issues."
 role: "Project lead and hands-on contributor"
 org: "BNY"
+year_label: "BNY, 2023–present (individual project dates not specified)"
+year_short: "2023–now"
 highlights:
   - { value: "9 pods", label: "release owner and primary UAT contact" }
-  - { value: "12 + 5+", label: "monthly releases and hotfixes coordinated (reported period)" }
+  - { value: "12 + 5+", label: "monthly releases and hotfixes coordinated" }
   - { value: "45–50", label: "microservices in the wider platform" }
   - { value: "20+", label: "service and interface pipeline setups recorded" }
 diagrams:
@@ -118,7 +120,7 @@ I handled first-line investigation and coordination for Test, UAT and production
 
 ## Outcomes
 
-Over the reported period I coordinated **12 monthly releases and at least 5 hotfixes** for nine pods. The value was a more predictable delivery process: teams moved through blockers with clear ownership and validation. I don't claim a percentage improvement in deployment time or failure rate, because there's no reliable baseline to measure against.
+I coordinated **12 monthly releases and at least 5 hotfixes** for nine pods. The value was a more predictable delivery process: teams moved through blockers with clear ownership and validation. I don't claim a percentage improvement in deployment time or failure rate, because there's no reliable baseline to measure against.
 
 ## Stack
 

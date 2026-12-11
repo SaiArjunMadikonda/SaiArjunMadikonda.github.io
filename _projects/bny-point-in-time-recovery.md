@@ -7,10 +7,12 @@ tags: [disaster recovery, aws s3, python, react, rest api]
 summary: "Led a two-engineer recovery initiative: timestamped transaction capture to Amazon S3, plus an API, React dashboard and replay workflow for recovering a selected window of business activity."
 role: "Project lead, built with another engineer"
 org: "BNY"
+year_label: "BNY, 2023–present (individual project dates not specified)"
+year_short: "2023–now"
 highlights:
   - { value: "2", label: "engineers: I led, with one collaborator" }
   - { value: "15", label: "application modules described in project notes" }
-  - { value: "up to 24h", label: "earlier potential data-loss exposure (reported)" }
+  - { value: "up to 24h", label: "potential data-loss exposure before this work" }
   - { value: "near real time", label: "capture goal (not a measured RPO)" }
 diagrams:
   arch:
@@ -24,7 +26,7 @@ diagrams:
       - [ { t: "1. Identify", d: "time + scope" }, { t: "2. Restore", d: "stable state" }, { t: "3. Locate", d: "captured records" }, { t: "4. Replay", d: "selected window" }, { t: "5. Validate", d: "data + audit" } ]
   rpo:
     type: compare
-    caption: "The recovery goal. The 24-hour figure is the reported earlier exposure; near real time is the capture objective, not a measured result."
+    caption: "The recovery goal. The 24-hour figure is the earlier exposure; near real time is the capture objective, not a measured result."
     bars:
       - { label: "Earlier exposure", value: "up to 24 h", pct: 100, tone: base }
       - { label: "Capture objective", value: "near real time", pct: 4, tone: target }
@@ -70,7 +72,7 @@ I led the project and worked with the other engineer across the whole capability
 
 {% include diagram.html id="rpo" %}
 
-- **RPO** (recovery point objective) is the maximum acceptable data loss, measured in time. The reported earlier potential exposure was **up to 24 hours**. The project's **goal** was to move toward **near-real-time capture**. That is a design goal, not a measured production RPO.
+- **RPO** (recovery point objective) is the maximum acceptable data loss, measured in time. Before this work, potential exposure was **up to 24 hours**. The project's **goal** was to move toward **near-real-time capture**. That is a design goal, not a measured production RPO.
 - **RTO** (recovery time objective) is the **maximum acceptable time to restore a service** after an interruption. The actual recovery duration is measured, for example in a drill, and compared with that target. Low capture lag doesn't make recovery fast on its own, because restore, selection, replay and validation all take time.
 
 To prove the result, you measure capture lag and completeness over time and run timed recovery drills. You report what was measured, not the design's intention.
